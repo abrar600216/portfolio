@@ -1,0 +1,2340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abrar A | AI Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Abrar A, an AI Engineer and Artificial Intelligence & Data Science student with experience in AI/ML, Generative AI and Data Analytics.">
+<meta name="author" content="Abrar A">
+<meta name="theme-color" content="#131418">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abrar A | AI Engineer Portfolio">
+<meta property="og:description" content="Portfolio of Abrar A, an AI Engineer and Artificial Intelligence & Data Science student with experience in AI/ML, Generative AI and Data Analytics.">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Abrar A | AI Engineer Portfolio">
+<meta name="twitter:description" content="Portfolio of Abrar A — AI Engineering, Machine Learning and Data Analytics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232DD4BF'/%3E%3Cstop offset='1' stop-color='%23F2C14E'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23131418'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='url(%23g)' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ABRAR A — Premium 3D AI Portfolio
+   Design system: deep purple / violet / electric orange / cream
+   ============================================================ */
+:root{
+  --bg:#131418;
+  --bg-2:#191B20;
+  --bg-3:#202329;
+  --charcoal:#16171b;
+  --surface:rgba(255,255,255,.045);
+  --surface-2:rgba(255,255,255,.07);
+  --border:rgba(255,255,255,.09);
+  --border-strong:rgba(255,255,255,.16);
+  --text:#F4EFE9;
+  --text-dim:rgba(244,239,233,.66);
+  --text-faint:rgba(244,239,233,.42);
+  --teal:#2DD4BF;
+  --teal-deep:#0D9488;
+  --emerald-deep:#134E4A;
+  --gold:#F2C14E;
+  --gold-soft:#F8D98A;
+  --cream:#F7EFE3;
+  --off-white:#F4EFE9;
+  --grad:linear-gradient(120deg,#2DD4BF 0%,#34D399 45%,#F2C14E 100%);
+  --grad-soft:linear-gradient(120deg,rgba(45,212,191,.16),rgba(242,193,78,.12));
+  --glow-violet:rgba(45,212,191,.35);
+  --glow-orange:rgba(242,193,78,.32);
+  --radius:20px;
+  --radius-sm:14px;
+  --font-head:'Sora',system-ui,sans-serif;
+  --font-body:'Manrope',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+  --nav-h:72px;
+  --shadow-card:0 24px 60px -24px rgba(0,0,0,.6);
+  --ease:cubic-bezier(.22,.9,.28,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+/* Atmosphere: layered gradients instead of a flat void */
+.bg-atmosphere{
+  position:fixed;inset:0;z-index:-3;pointer-events:none;
+  background:
+    radial-gradient(900px 620px at 12% -6%,rgba(13,148,136,.22),transparent 60%),
+    radial-gradient(800px 600px at 96% 12%,rgba(242,193,78,.09),transparent 55%),
+    radial-gradient(1000px 800px at 50% 118%,rgba(13,148,136,.16),transparent 60%),
+    linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 55%,var(--bg) 100%);
+}
+.bg-grid{
+  position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.5;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 20%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 20%,transparent 75%);
+}
+::selection{background:rgba(45,212,191,.45);color:#fff}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--teal-deep),var(--gold));border-radius:8px;border:2px solid var(--bg)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.15;font-weight:700;letter-spacing:-.02em}
+
+/* ---------- Utilities ---------- */
+.container{width:min(1180px,92%);margin-inline:auto}
+.glass{
+  background:var(--surface);
+  border:1px solid var(--border);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-radius:var(--radius);
+}
+.mono{font-family:var(--font-mono)}
+.grad-text{
+  background:var(--grad);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+
+/* ---------- Scroll progress ---------- */
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;z-index:1000;background:var(--grad);box-shadow:0 0 12px var(--glow-violet)}
+
+/* ---------- Cursor-following light (subtle, not a custom cursor) ---------- */
+#cursor-light{
+  position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(560px circle at var(--mx,50%) var(--my,30%),rgba(45,212,191,.075),transparent 65%);
+  transition:opacity .4s ease;
+}
+@media (hover:none){#cursor-light{display:none}}
+
+/* ---------- Floating nav ---------- */
+.nav-wrap{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:900;width:min(1180px,94%)}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:10px 14px 10px 22px;border-radius:60px;
+  background:rgba(20,22,27,.62);
+  border:1px solid var(--border);
+  backdrop-filter:blur(22px) saturate(150%);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:0 16px 44px -18px rgba(0,0,0,.65);
+}
+.nav-logo{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:800;font-size:1.02rem;letter-spacing:.02em}
+.nav-logo .mark{
+  width:34px;height:34px;border-radius:11px;display:grid;place-items:center;
+  background:var(--grad);color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 18px -4px var(--glow-violet);
+}
+.nav-logo small{display:block;font-family:var(--font-mono);font-size:.58rem;font-weight:400;color:var(--text-faint);letter-spacing:.14em;text-transform:uppercase}
+.nav-links{display:flex;gap:2px;list-style:none}
+.nav-links a{
+  position:relative;display:block;padding:8px 13px;border-radius:30px;
+  font-size:.86rem;font-weight:600;color:var(--text-dim);
+  transition:color .25s,background .25s;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a.active{color:var(--text);background:var(--surface-2)}
+.nav-links a.active::after{
+  content:"";position:absolute;left:50%;bottom:3px;transform:translateX(-50%);
+  width:16px;height:2px;border-radius:2px;background:var(--grad);
+}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.nav-btn{
+  border:1px solid var(--border-strong);background:var(--surface);
+  color:var(--text);padding:9px 18px;border-radius:30px;font-weight:700;font-size:.84rem;
+  transition:transform .25s var(--ease),box-shadow .25s,border-color .25s;
+}
+.nav-btn:hover{transform:translateY(-1px);border-color:var(--teal);box-shadow:0 8px 24px -8px var(--glow-violet)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:0;padding:10px}
+.hamburger span{width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform .35s var(--ease),opacity .25s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{
+  display:none;margin-top:10px;padding:10px;border-radius:22px;
+  background:rgba(20,22,27,.9);border:1px solid var(--border);
+  backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+}
+.mobile-menu.open{display:block;animation:menuIn .3s var(--ease)}
+@keyframes menuIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mobile-menu a{display:block;padding:12px 16px;border-radius:14px;font-weight:600;color:var(--text-dim)}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--text);background:var(--surface-2)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:13px 26px;border-radius:32px;border:0;
+  font-family:var(--font-head);font-weight:700;font-size:.92rem;letter-spacing:.01em;
+  transition:transform .3s var(--ease),box-shadow .3s,border-color .3s,background .3s;
+  will-change:transform;position:relative;
+}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-primary{
+  background:var(--grad);color:#fff;
+  box-shadow:0 14px 34px -10px var(--glow-violet),inset 0 1px 0 rgba(255,255,255,.25);
+}
+.btn-primary:hover{box-shadow:0 20px 44px -10px var(--glow-orange),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-ghost{
+  background:var(--surface);border:1px solid var(--border-strong);color:var(--text);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.btn-ghost:hover{border-color:var(--teal);box-shadow:0 10px 30px -12px var(--glow-violet)}
+.btn-orange{background:linear-gradient(120deg,#F5CB62,#E4B23A);color:#211700;box-shadow:0 14px 34px -10px var(--glow-orange)}
+.btn-sm{padding:9px 18px;font-size:.82rem}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--nav-h) + 70px) 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center;width:min(1180px,92%)}
+@media (min-width:821px){
+  .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(380px,.95fr);gap:24px}
+  .hero-copy{min-width:0}
+  .hero-visual{height:min(58vh,520px);min-height:460px;width:100%;max-width:none;margin:0}
+  .hero-scroll-cue{position:absolute;left:50%;bottom:28px;margin:0;transform:translateX(-50%)}
+  .profile-card{left:-24px;bottom:18px}
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:30px;
+  background:var(--grad-soft);border:1px solid rgba(45,212,191,.3);
+  font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.hero h1{
+  font-size:clamp(3rem,6.4vw,5.1rem);font-weight:800;margin:22px 0 8px;letter-spacing:-.03em;
+}
+.hero .role-line{font-family:var(--font-mono);font-size:clamp(.95rem,1.6vw,1.15rem);color:var(--teal);font-weight:600;margin-bottom:6px}
+.hero .role-line em{color:var(--gold-soft);font-style:normal}
+.hero .headline{font-size:clamp(1.05rem,1.9vw,1.3rem);font-weight:600;color:var(--text);margin:20px 0 14px;max-width:34ch}
+.hero .sub{color:var(--text-dim);max-width:52ch;font-size:.98rem}
+.hero-loc{display:flex;align-items:center;gap:8px;margin-top:16px;color:var(--text-faint);font-size:.88rem}
+.hero-loc svg{width:15px;height:15px;color:var(--gold)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-socials{display:flex;gap:12px;margin-top:30px}
+.social-btn{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  background:var(--surface);border:1px solid var(--border);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;
+}
+.social-btn svg{width:19px;height:19px}
+.social-btn:hover{transform:translateY(-4px);border-color:var(--teal);box-shadow:0 12px 28px -10px var(--glow-violet)}
+.hero-scroll-cue{position:static;margin:36px auto 0;transform:none;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--text-faint);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.hero-scroll-cue .line{width:1px;height:44px;background:linear-gradient(var(--teal),transparent);animation:cueDrop 2.2s ease-in-out infinite}
+@keyframes cueDrop{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* Hero 3D visual */
+.hero-visual{position:relative;height:min(56vh,520px);min-height:400px;width:100%;max-width:760px;margin-inline:auto}
+#hero-3d{position:absolute;inset:0;border-radius:28px}
+#hero-3d canvas{width:100%!important;height:100%!important;display:block}
+.hero-visual .fallback-orb{position:absolute;inset:0;display:none;place-items:center}
+.hero-visual.no-webgl .fallback-orb{display:grid}
+.fallback-orb .orb{
+  width:min(52vw,380px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 34% 30%,rgba(45,212,191,.85),rgba(13,148,136,.5) 42%,rgba(242,193,78,.28) 70%,transparent 78%);
+  filter:blur(2px);animation:orbFloat 7s ease-in-out infinite;
+}
+.fallback-orb .ring{position:absolute;border:1px solid rgba(45,212,191,.35);border-radius:50%}
+.fallback-orb .r1{width:70%;aspect-ratio:1;animation:spinSlow 26s linear infinite}
+.fallback-orb .r2{width:88%;aspect-ratio:1;border-color:rgba(242,193,78,.25);animation:spinSlow 38s linear infinite reverse}
+@keyframes orbFloat{0%,100%{transform:translateY(-12px)}50%{transform:translateY(12px)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.profile-card{
+  position:absolute;left:-6px;bottom:6px;z-index:5;
+  display:flex;align-items:center;gap:14px;padding:14px 20px 14px 14px;
+  background:rgba(24,26,31,.72);border:1.5px solid rgba(45,212,191,.62);
+  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
+  border-radius:20px;box-shadow:var(--shadow-card),0 0 0 1px rgba(45,212,191,.2),0 0 36px -6px rgba(45,212,191,.4);
+  animation:floaty 6s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.avatar{
+  width:58px;height:58px;border-radius:50%;padding:3px;flex:none;
+  background:var(--grad);cursor:pointer;position:relative;
+}
+.avatar img,.avatar .monogram{
+  width:100%;height:100%;border-radius:50%;object-fit:cover;
+  background:radial-gradient(circle at 32% 28%,#14332f,#17181d);
+  display:grid;place-items:center;font-family:var(--font-head);font-weight:800;font-size:1.15rem;
+}
+.avatar::after{
+  content:"";position:absolute;right:1px;bottom:1px;width:13px;height:13px;border-radius:50%;
+  background:#3ED598;border:3px solid #191b20;
+}
+.profile-card .pc-name{font-family:var(--font-head);font-weight:700;font-size:.98rem}
+.profile-card .pc-role{font-size:.76rem;color:var(--text-dim)}
+.profile-card .pc-hint{font-size:.64rem;color:var(--text-faint);margin-top:2px}
+
+/* ---------- Sections ---------- */
+section{padding:110px 0;position:relative}
+.section-head{margin-bottom:56px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--font-mono);font-size:.74rem;font-weight:600;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--teal);
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--grad)}
+.section-title{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:12px}
+.section-sub{color:var(--text-dim);max-width:62ch;margin-top:12px}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.about-lead{font-size:clamp(1.1rem,1.8vw,1.32rem);font-weight:600;line-height:1.6}
+.about-lead .hl-v{color:var(--teal)}
+.about-lead .hl-o{color:var(--gold-soft)}
+.about-text{color:var(--text-dim);margin-top:18px}
+.about-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{
+  padding:7px 15px;border-radius:30px;font-size:.8rem;font-weight:600;color:var(--text-dim);
+  background:var(--surface);border:1px solid var(--border);
+  transition:border-color .25s,color .25s,transform .25s var(--ease);
+}
+.chip:hover{border-color:var(--teal);color:var(--text);transform:translateY(-2px)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.stat-card{
+  padding:26px 22px;position:relative;overflow:hidden;
+  transition:transform .35s var(--ease),border-color .35s,box-shadow .35s;
+  transform-style:preserve-3d;
+}
+.stat-card::before{
+  content:"";position:absolute;inset:0;opacity:0;transition:opacity .35s;
+  background:radial-gradient(340px 180px at 70% 0%,rgba(45,212,191,.14),transparent 70%);
+}
+.stat-card:hover::before{opacity:1}
+.stat-card:hover{border-color:rgba(45,212,191,.45);box-shadow:0 28px 60px -22px var(--glow-violet)}
+.stat-num{font-family:var(--font-head);font-size:2.3rem;font-weight:800;line-height:1}
+.stat-card:nth-child(1) .stat-num,.stat-card:nth-child(4) .stat-num{color:var(--teal)}
+.stat-card:nth-child(2) .stat-num,.stat-card:nth-child(3) .stat-num{color:var(--gold)}
+.stat-label{margin-top:8px;font-size:.86rem;color:var(--text-dim);font-weight:600}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.skill-card{
+  padding:28px;position:relative;overflow:hidden;transform-style:preserve-3d;
+  transition:border-color .35s,box-shadow .35s;
+}
+.skill-card::before{
+  content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;opacity:0;transition:opacity .35s;
+  background:linear-gradient(135deg,rgba(45,212,191,.55),rgba(242,193,78,.45));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+}
+.skill-card:hover::before{opacity:1}
+.skill-card:hover{box-shadow:0 30px 64px -24px var(--glow-violet)}
+.skill-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;
+  background:var(--grad-soft);border:1px solid var(--border-strong);
+}
+.skill-icon svg{width:22px;height:22px}
+.skill-cat{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-faint)}
+.skill-card h3{font-size:1.12rem;margin:4px 0 14px}
+.skill-tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  padding:6px 13px;border-radius:10px;font-size:.78rem;font-weight:600;
+  background:rgba(45,212,191,.09);border:1px solid rgba(45,212,191,.22);color:var(--off-white);
+  transition:background .25s,transform .25s var(--ease),border-color .25s;
+}
+.tag:hover{background:rgba(242,193,78,.14);border-color:rgba(242,193,78,.4);transform:translateY(-2px)}
+
+/* ---------- Experience / Timeline ---------- */
+.timeline{position:relative;max-width:920px;margin-inline:auto;padding:12px 0}
+.timeline-line{
+  position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);
+  background:rgba(255,255,255,.08);border-radius:2px;
+}
+.timeline-line .fill{
+  position:absolute;top:0;left:0;width:100%;height:0%;
+  background:linear-gradient(180deg,var(--teal),var(--gold));
+  box-shadow:0 0 14px var(--glow-violet);
+}
+.tl-item{position:relative;width:50%;padding:10px 52px 42px}
+.tl-item:nth-child(odd){left:0;text-align:right}
+.tl-item:nth-child(even){left:50%}
+.tl-node{
+  position:absolute;top:26px;width:16px;height:16px;border-radius:50%;
+  background:var(--bg-2);border:2px solid var(--border-strong);z-index:2;
+  transition:border-color .4s,box-shadow .4s,background .4s;
+}
+.tl-item:nth-child(odd) .tl-node{right:-8px}
+.tl-item:nth-child(even) .tl-node{left:-8px}
+.tl-item.lit .tl-node{border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 5px rgba(242,193,78,.15),0 0 18px var(--glow-orange)}
+.tl-card{
+  padding:24px 26px;text-align:left;transform-style:preserve-3d;
+  transition:border-color .35s,box-shadow .35s;
+}
+.tl-card:hover{border-color:rgba(242,193,78,.4);box-shadow:0 26px 56px -22px var(--glow-orange)}
+.tl-date{font-family:var(--font-mono);font-size:.72rem;color:var(--gold-soft);letter-spacing:.08em;font-weight:600}
+.tl-card h3{font-size:1.06rem;margin:8px 0 2px}
+.tl-org{font-size:.86rem;color:var(--teal);font-weight:700}
+.tl-loc{font-size:.76rem;color:var(--text-faint);margin-top:2px}
+.tl-desc{font-size:.88rem;color:var(--text-dim);margin-top:12px}
+.tl-bullets{list-style:none;display:grid;gap:8px;margin-top:12px}
+.tl-bullets li{font-size:.85rem;color:var(--text-dim);padding-left:16px;position:relative}
+.tl-bullets li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+
+/* ---------- Projects ---------- */
+.projects-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.filter-pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{
+  padding:8px 17px;border-radius:30px;font-size:.8rem;font-weight:700;color:var(--text-dim);
+  background:var(--surface);border:1px solid var(--border);transition:all .25s;
+}
+.pill:hover{color:var(--text);border-color:var(--border-strong)}
+.pill.active{color:#fff;background:var(--grad);border-color:transparent;box-shadow:0 8px 22px -8px var(--glow-violet)}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:24px}
+.project-card{
+  overflow:hidden;display:flex;flex-direction:column;transform-style:preserve-3d;
+  transition:border-color .35s,box-shadow .35s;
+}
+.project-card:hover{border-color:rgba(45,212,191,.5);box-shadow:0 34px 70px -26px var(--glow-violet)}
+.pc-media{position:relative;aspect-ratio:16/9.4;overflow:hidden;background:var(--bg-3)}
+.pc-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.project-card:hover .pc-media img{transform:scale(1.06)}
+.pc-media .ph{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:
+    radial-gradient(420px 220px at 24% 18%,rgba(45,212,191,.24),transparent 65%),
+    radial-gradient(380px 240px at 82% 88%,rgba(242,193,78,.18),transparent 60%),
+    var(--bg-3);
+}
+.pc-media .ph span{font-family:var(--font-head);font-weight:800;font-size:2.4rem;opacity:.9}
+.pc-cat{
+  position:absolute;top:14px;left:14px;padding:5px 13px;border-radius:20px;
+  font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(19,20,24,.72);border:1px solid rgba(45,212,191,.4);color:var(--teal);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+}
+.pc-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.pc-body h3{font-size:1.12rem}
+.pc-date{font-family:var(--font-mono);font-size:.68rem;color:var(--text-faint);margin-top:4px}
+.pc-desc{font-size:.87rem;color:var(--text-dim);margin-top:10px;flex:1}
+.pc-tech{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.pc-actions{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:26px;
+  font-size:.78rem;font-weight:700;border:1px solid var(--border-strong);color:var(--text);
+  background:var(--surface);transition:all .25s;
+}
+.mini-btn svg{width:14px;height:14px}
+.mini-btn:hover{border-color:var(--teal);color:#fff;box-shadow:0 8px 20px -8px var(--glow-violet)}
+.mini-btn.accent{background:var(--grad);border:0;color:#fff}
+.mini-btn.accent:hover{box-shadow:0 10px 24px -8px var(--glow-orange)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:80px 30px;border:1px dashed var(--border-strong);border-radius:var(--radius);
+}
+.empty-state .es-icon{width:70px;height:70px;margin:0 auto 20px;border-radius:22px;display:grid;place-items:center;background:var(--grad-soft);border:1px solid var(--border-strong)}
+.empty-state .es-icon svg{width:30px;height:30px;color:var(--teal)}
+.empty-state h3{font-size:1.2rem}
+.empty-state p{color:var(--text-dim);margin:10px auto 24px;max-width:44ch;font-size:.92rem}
+
+/* ---------- Education (cream band) ---------- */
+.education-band{
+  background:linear-gradient(180deg,transparent,rgba(247,239,227,.045) 12%,rgba(247,239,227,.06) 88%,transparent);
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.edu-card{
+  display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;padding:38px 40px;
+  transform-style:preserve-3d;
+}
+.edu-logo{
+  width:96px;height:96px;border-radius:26px;flex:none;overflow:hidden;cursor:pointer;position:relative;
+  background:var(--grad-soft);border:1px solid var(--border-strong);display:grid;place-items:center;
+}
+.edu-logo img{width:100%;height:100%;object-fit:cover}
+.edu-logo .ph-letters{
+  max-width:86px;text-align:center;
+  font-family:var(--font-head);font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--teal);
+}
+.edu-logo .cam{
+  position:absolute;inset:auto 6px 6px auto;display:none;
+}
+.edu-logo:hover .cam{display:block}
+.edu-degree{font-size:clamp(1.15rem,2vw,1.5rem)}
+.edu-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:10px;color:var(--text-dim);font-size:.9rem}
+.edu-meta svg{width:15px;height:15px;color:var(--gold);vertical-align:-2px;margin-right:6px}
+.edu-badge{
+  padding:12px 20px;border-radius:18px;text-align:center;flex:none;
+  background:var(--grad-soft);border:1px solid rgba(45,212,191,.35);
+}
+.edu-badge .yr{font-family:var(--font-head);font-weight:800;font-size:1.35rem;color:var(--teal)}
+.edu-badge .yl{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint)}
+
+/* ---------- Highlights ---------- */
+.highlights-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.hl-card{
+  padding:24px;display:flex;gap:16px;align-items:flex-start;transform-style:preserve-3d;
+  transition:border-color .35s,box-shadow .35s;
+}
+.hl-card:hover{border-color:rgba(242,193,78,.45);box-shadow:0 26px 56px -24px var(--glow-orange)}
+.hl-dot{
+  width:38px;height:38px;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:var(--grad-soft);border:1px solid var(--border-strong);
+}
+.hl-dot svg{width:17px;height:17px}
+.hl-card h4{font-size:.95rem}
+.hl-card p{font-size:.8rem;color:var(--text-faint);margin-top:3px}
+.hl-num{font-family:var(--font-head);font-weight:800;font-size:1.5rem;line-height:1;color:var(--gold);margin-bottom:4px}
+
+/* ---------- Resume ---------- */
+.resume-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:stretch}
+.resume-preview{
+  min-height:420px;display:flex;flex-direction:column;overflow:hidden;padding:0;
+}
+.resume-preview .rp-bar{
+  display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--border);
+  background:rgba(255,255,255,.03);
+}
+.rp-bar .dots{display:flex;gap:5px}
+.rp-bar .dots i{width:9px;height:9px;border-radius:50%;background:var(--border-strong)}
+.rp-bar .dots i:first-child{background:var(--gold)}
+.rp-bar .dots i:nth-child(2){background:var(--teal)}
+.rp-bar .fname{font-family:var(--font-mono);font-size:.7rem;color:var(--text-faint);margin-left:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rp-open{font-family:var(--font-mono);font-size:.66rem;font-weight:600;color:var(--teal);text-decoration:none;border:1px solid var(--border-strong);padding:3px 11px;border-radius:9px;margin-right:8px;flex:none;transition:border-color .25s,background .25s}
+.rp-open:hover{border-color:var(--teal);background:rgba(45,212,191,.1)}
+.rp-empty{flex:1;display:grid;place-items:center;padding:40px;text-align:center}
+.rp-empty .icon{width:64px;height:64px;margin:0 auto 16px;border-radius:20px;display:grid;place-items:center;background:var(--grad-soft);border:1px solid var(--border-strong)}
+.rp-empty .icon svg{width:28px;height:28px;color:var(--teal)}
+.rp-empty p{color:var(--text-dim);font-size:.9rem;max-width:32ch;margin:0 auto 18px}
+.rp-empty code{font-family:var(--font-mono);font-size:.72rem;color:var(--gold-soft)}
+.resume-preview iframe,.resume-preview object{flex:1;width:100%;min-height:340px;border:0;background:#fff}
+.resume-side{display:flex;flex-direction:column;gap:22px}
+.resume-note{padding:26px 28px}
+.resume-note h3{font-size:1.25rem}
+.resume-note p{color:var(--text-dim);font-size:.92rem;margin-top:10px}
+.resume-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.resume-meta{font-family:var(--font-mono);font-size:.72rem;color:var(--text-faint);margin-top:16px}
+.resume-facts{padding:22px 26px}
+.resume-facts h4{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-family:var(--font-mono);font-weight:600}
+.resume-facts ul{list-style:none;margin-top:12px;display:grid;gap:9px}
+.resume-facts li{font-size:.86rem;color:var(--text-dim);padding-left:20px;position:relative}
+.resume-facts li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:3px;background:var(--grad)}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:start}
+.contact-info{padding:34px;position:relative;overflow:hidden}
+.contact-info::after{
+  content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-90px;bottom:-90px;
+  background:radial-gradient(circle,rgba(242,193,78,.16),transparent 70%);pointer-events:none;
+}
+.contact-info h3{font-size:1.35rem}
+.contact-info>p{color:var(--text-dim);font-size:.92rem;margin-top:12px}
+.contact-rows{margin-top:26px;display:grid;gap:14px}
+.contact-row{display:flex;align-items:center;gap:14px}
+.contact-row .cr-ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;flex:none;background:var(--grad-soft);border:1px solid var(--border-strong)}
+.contact-row .cr-ic svg{width:18px;height:18px;color:var(--teal)}
+.contact-row .cr-l{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);font-family:var(--font-mono)}
+.contact-row .cr-v{font-weight:600;font-size:.92rem;word-break:break-all}
+.contact-row .cr-v a{color:inherit;text-decoration:none;border-bottom:1px dashed rgba(45,212,191,.45);transition:border-color .25s}
+.contact-row .cr-v a:hover{border-bottom:1px solid rgba(45,212,191,.9)}
+.contact-socials{display:flex;gap:10px;margin-top:28px}
+.contact-form{padding:34px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-field{display:flex;flex-direction:column;gap:8px}
+.form-field.full{grid-column:1/-1}
+.form-field label{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim)}
+.form-field input,.form-field textarea,.form-field select{
+  font-family:var(--font-body);font-size:.94rem;color:var(--text);
+  background:rgba(255,255,255,.045);border:1px solid var(--border);border-radius:13px;
+  padding:13px 16px;outline:none;transition:border-color .25s,box-shadow .25s;width:100%;
+}
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{
+  border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,191,.18);
+}
+.form-field textarea{resize:vertical;min-height:130px}
+.form-field input::placeholder,.form-field textarea::placeholder{color:var(--text-faint)}
+.contact-form .form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--border);padding:38px 0 44px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.footer-inner p{color:var(--text-faint);font-size:.82rem}
+.footer-inner .mono{font-size:.72rem}
+.footer-mail{color:var(--teal);text-decoration:none;border-bottom:1px dashed rgba(45,212,191,.45);transition:border-color .25s}
+.footer-mail:hover{border-bottom:1px solid rgba(45,212,191,.9)}
+
+/* ---------- Modals ---------- */
+.modal{
+  position:fixed;inset:0;z-index:1100;display:none;align-items:center;justify-content:center;padding:22px;
+  background:rgba(8,9,12,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.modal.open{display:flex;animation:modalIn .3s var(--ease)}
+@keyframes modalIn{from{opacity:0}to{opacity:1}}
+.modal-panel{
+  width:min(880px,100%);max-height:88vh;overflow-y:auto;
+  background:rgba(22,24,29,.92);border:1px solid var(--border-strong);
+  border-radius:26px;box-shadow:0 44px 110px -30px rgba(0,0,0,.8);
+  animation:panelIn .4s var(--ease);
+}
+.modal-panel.narrow{width:min(640px,100%)}
+.modal-panel.wide{width:min(1020px,100%)}
+@keyframes panelIn{from{opacity:0;transform:translateY(26px) scale(.98)}to{opacity:1;transform:none}}
+.modal-head{
+  position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:18px 26px;border-bottom:1px solid var(--border);
+  background:rgba(22,24,29,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-radius:26px 26px 0 0;
+}
+.modal-head h3{font-size:1.05rem}
+.modal-close{
+  width:38px;height:38px;border-radius:12px;border:1px solid var(--border-strong);
+  background:var(--surface);color:var(--text);font-size:1.05rem;line-height:1;
+  display:grid;place-items:center;transition:all .25s;flex:none;
+}
+.modal-close:hover{border-color:var(--gold);color:var(--gold)}
+.modal-body{padding:26px}
+
+/* Project detail case-study layout */
+.pd-hero{border-radius:20px;overflow:hidden;border:1px solid var(--border);aspect-ratio:16/8;background:var(--bg-3)}
+.pd-hero img{width:100%;height:100%;object-fit:cover}
+.pd-hero .ph{width:100%;height:100%;display:grid;place-items:center}
+.pd-hero .ph span{font-family:var(--font-head);font-weight:800;font-size:3rem;opacity:.85}
+.pd-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:20px}
+.pd-top .badges{display:flex;gap:8px;flex-wrap:wrap}
+.pd-cols{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;margin-top:24px}
+.pd-block h4{font-size:.72rem;font-family:var(--font-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.pd-block{margin-bottom:24px}
+.pd-block p{color:var(--text-dim);font-size:.94rem}
+.pd-block ul{list-style:none;display:grid;gap:9px;margin-top:4px}
+.pd-block ul li{padding-left:24px;position:relative;color:var(--text-dim);font-size:.92rem}
+.pd-block ul li::before{content:"";position:absolute;left:2px;top:8px;width:9px;height:9px;border-radius:3px;background:var(--grad)}
+.pd-side{display:flex;flex-direction:column;gap:16px}
+.pd-side .glass{padding:20px 22px}
+.pd-side h5{font-size:.7rem;font-family:var(--font-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--text-faint);margin-bottom:12px}
+.pd-links{display:flex;flex-direction:column;gap:10px}
+.pd-shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:6px}
+.pd-shots img{border-radius:12px;border:1px solid var(--border);aspect-ratio:16/10;object-fit:cover;width:100%}
+.pd-video{margin-top:8px}
+.pd-video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}
+
+/* Manage form */
+.mgmt-list{display:grid;gap:12px;margin-bottom:26px}
+.mgmt-row{
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:15px 18px;border:1px solid var(--border);border-radius:15px;background:var(--surface);
+}
+.mgmt-row .mr-name{font-weight:700;font-size:.94rem}
+.mgmt-row .mr-cat{font-size:.72rem;color:var(--text-faint);font-family:var(--font-mono);margin-top:2px}
+.mgmt-row .mr-actions{display:flex;gap:8px}
+.icon-btn{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  border:1px solid var(--border-strong);background:var(--surface);color:var(--text-dim);
+  transition:all .25s;
+}
+.icon-btn svg{width:15px;height:15px}
+.icon-btn:hover{color:#fff;border-color:var(--teal)}
+.icon-btn.danger:hover{border-color:#ff5c5c;color:#ff8b8b}
+.mgmt-divider{display:flex;align-items:center;gap:14px;margin:26px 0;color:var(--text-faint);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-family:var(--font-mono)}
+.mgmt-divider::before,.mgmt-divider::after{content:"";flex:1;height:1px;background:var(--border)}
+.f-hint{font-size:.72rem;color:var(--text-faint);font-weight:400;text-transform:none;letter-spacing:0}
+.form-actions-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+
+/* Screenshots preview in form */
+.shot-thumbs{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.shot-thumbs .st{position:relative;width:74px;height:52px;border-radius:9px;overflow:hidden;border:1px solid var(--border-strong)}
+.shot-thumbs .st img{width:100%;height:100%;object-fit:cover}
+.shot-thumbs .st button{
+  position:absolute;top:2px;right:2px;width:18px;height:18px;border-radius:6px;border:0;
+  background:rgba(0,0,0,.65);color:#fff;font-size:.6rem;display:grid;place-items:center;
+}
+
+/* ---------- Toast ---------- */
+#toast-wrap{position:fixed;bottom:24px;right:24px;z-index:1300;display:flex;flex-direction:column;gap:10px}
+.toast{
+  display:flex;align-items:center;gap:11px;padding:14px 20px;border-radius:15px;
+  background:rgba(25,27,33,.94);border:1px solid var(--border-strong);
+  box-shadow:0 22px 54px -16px rgba(0,0,0,.7);font-size:.88rem;font-weight:600;
+  animation:toastIn .35s var(--ease);max-width:340px;
+}
+.toast.out{animation:toastOut .3s var(--ease) forwards}
+.toast .t-dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--teal);box-shadow:0 0 10px var(--glow-violet)}
+.toast.warn .t-dot{background:var(--gold);box-shadow:0 0 10px var(--glow-orange)}
+@keyframes toastIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes toastOut{to{opacity:0;transform:translateY(10px)}}
+
+/* ---------- Reveal on scroll ---------- */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-delay="1"]{transition-delay:.08s}
+.reveal[data-delay="2"]{transition-delay:.16s}
+.reveal[data-delay="3"]{transition-delay:.24s}
+.reveal[data-delay="4"]{transition-delay:.32s}
+.tl-item{opacity:0;transform:translateY(40px) rotate(.6deg);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.tl-item:nth-child(even){transform:translateY(40px) rotate(-.6deg)}
+.tl-item.in{opacity:1;transform:none}
+
+/* ---------- Tilt safety ---------- */
+[data-tilt]{transition:transform .45s var(--ease)}
+[data-tilt].tilting{transition:transform .12s ease-out;will-change:transform}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{gap:32px}
+  .hero-visual{height:420px}
+  .profile-card{left:8px;bottom:-6px}
+  .about-grid{grid-template-columns:1fr;gap:36px}
+  .resume-grid{grid-template-columns:1fr}
+  .pd-cols{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .nav-links{display:none}
+  .nav-cta .nav-btn{display:none}
+  .hamburger{display:flex}
+  .timeline-line{left:11px}
+  .tl-item{width:100%;left:0!important;text-align:left;padding:6px 0 36px 46px}
+  .tl-item .tl-node{left:4px!important;right:auto!important}
+  .contact-grid{grid-template-columns:1fr}
+  .edu-card{grid-template-columns:1fr;text-align:left;gap:22px;padding:30px 26px}
+  .edu-badge{text-align:center}
+  section{padding:84px 0}
+}
+@media (max-width:600px){
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .form-grid{grid-template-columns:1fr}
+  .hero h1{font-size:2.7rem}
+  .hero-visual{height:340px;min-height:300px}
+  .hero-scroll-cue{margin-top:24px}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .profile-card{padding:10px 14px 10px 10px}
+  .profile-card>div:last-child{display:none}
+  .avatar{width:46px;height:46px}
+  section{padding:70px 0}
+  #toast-wrap{left:16px;right:16px;bottom:16px}
+  .toast{max-width:none}
+}
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  .reveal,.tl-item{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bg-atmosphere" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div id="cursor-light" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Primary">
+    <a class="nav-logo" href="#home">
+      <span class="mark">A</span>
+      <span>Abrar A<small>AI Engineer</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="nav-btn magnetic">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-badge"><span class="dot"></span>Open to AI Engineer Opportunities</span>
+      <h1>ABRAR <span class="grad-text">A</span></h1>
+      <p class="role-line">AI Engineer <em>•</em> Artificial Intelligence & Data Science</p>
+      <p class="headline">Building intelligent solutions with AI, Machine Learning, Generative AI and Data.</p>
+      <p class="sub">B.Tech Artificial Intelligence &amp; Data Science student with four internships across AI engineering, machine learning and data analytics.</p>
+      <p class="hero-loc">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Bengaluru, Karnataka, India
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary magnetic">View My Work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#resume" class="btn btn-ghost magnetic" id="hero-resume-btn">Download Resume
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost magnetic">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a class="social-btn magnetic" id="social-linkedin" href="https://www.linkedin.com/in/abrar-a-269663332/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+        </a>
+        
+        <a class="social-btn magnetic" href="mailto:abrarrx65@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6L22 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="hero-visual">
+      <div id="hero-3d" aria-hidden="true"></div>
+      <div class="fallback-orb" aria-hidden="true">
+        <div class="ring r2"></div><div class="ring r1"></div><div class="orb"></div>
+      </div>
+      <div class="profile-card">
+        <div class="avatar" id="profile-avatar" title="Click to upload a profile photo">
+          <div class="monogram" id="avatar-monogram">AA</div>
+        </div>
+        <div>
+          <div class="pc-name">Abrar A</div>
+          <div class="pc-role">AI Engineer</div>
+          <div class="pc-hint">tap avatar to add photo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true"><span>Scroll</span><div class="line"></div></div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">01 — About</span>
+      <h2 class="section-title">Turning raw data into <span class="grad-text">decisions</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal" data-delay="1">
+        <p class="about-lead">I'm a B.Tech <span class="hl-v">Artificial Intelligence & Data Science</span> student who enjoys turning raw data into decisions and ideas into <span class="hl-o">working products</span>.</p>
+        <p class="about-text">My work sits at the intersection of machine learning, Generative AI and data analytics — building and evaluating models in Python, working with LLMs, RAG and LangChain, and turning datasets into Power BI dashboards and clear visual insights. I care about the full journey: from raw, messy data to a clean model, and from a working solution to an interface people can actually use.</p>
+        <p class="about-text">I'm now looking for AI Engineer, Machine Learning Engineer and Generative AI Engineer opportunities where I can apply my internship experience and keep growing as an engineer.</p>
+        <div class="about-chips">
+          <span class="chip">AI & Machine Learning</span><span class="chip">Generative AI</span>
+          <span class="chip">Python</span><span class="chip">Data Analytics</span>
+          <span class="chip">Data Visualization</span><span class="chip">UI/UX</span>
+        </div>
+      </div>
+      <div class="stats-grid" id="stats-grid"><!-- rendered by JS --></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">02 — Skills</span>
+      <h2 class="section-title">Technical Skills &amp; <span class="grad-text">Expertise</span></h2>
+      <p class="section-sub">A toolkit for building intelligent AI solutions, developing machine learning models, and transforming data into meaningful insights.</p>
+    </div>
+    <div class="skills-grid" id="skills-grid"><!-- rendered by JS --></div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center">
+      <span class="eyebrow" style="justify-content:center">03 — Experience</span>
+      <h2 class="section-title">Where I've <span class="grad-text">built & learned</span></h2>
+      <p class="section-sub" style="margin-inline:auto">Four internships across AI engineering, machine learning and data analytics.</p>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timeline-line"><div class="fill" id="tl-fill"></div></div>
+      <!-- items rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">04 — Projects</span>
+      <h2 class="section-title">Things I've <span class="grad-text">designed & shipped</span></h2>
+      <p class="section-sub">A curated showcase — open a project to read the full case study: the problem, the solution and what it does.</p>
+    </div>
+    <div class="projects-toolbar reveal" data-delay="1">
+      <div class="filter-pills" id="filter-pills"><!-- rendered by JS --></div>
+      <button class="btn btn-ghost btn-sm magnetic" id="manage-projects-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+        Manage Projects
+      </button>
+    </div>
+    <div class="projects-grid" id="projects-grid"><!-- rendered by JS --></div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="education-band">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">05 — Education</span>
+      <h2 class="section-title">Foundations in <span class="grad-text">AI & Data Science</span></h2>
+    </div>
+    <div class="edu-card glass reveal" data-tilt data-delay="1" id="edu-card">
+      <div class="edu-logo" id="edu-logo" title="C. Abdul Hakeem College of Engineering &amp; Technology — click to add your college logo">
+        <span class="ph-letters">CAHCET</span>
+        <input type="file" id="edu-logo-input" accept="image/*" hidden>
+      </div>
+      <div>
+        <h3 class="edu-degree">B.Tech — Artificial Intelligence & Data Science</h3>
+        <div class="edu-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>C. Abdul Hakeem College of Engineering & Technology</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>Affiliated to Anna University</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Tamil Nadu, India</span>
+        </div>
+      </div>
+      <div class="edu-badge">
+        <div class="yr">2023 – 2027</div>
+        <div class="yl">Expected Graduation</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HIGHLIGHTS ================= -->
+<section id="highlights">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">06 — Highlights</span>
+      <h2 class="section-title">Professional <span class="grad-text">Highlights</span></h2>
+      <p class="section-sub">Real experience, practical projects, and measurable achievements across AI, Machine Learning, and Data Analytics.</p>
+    </div>
+    <div class="highlights-grid" id="highlights-grid"><!-- rendered by JS --></div>
+  </div>
+</section>
+
+<!-- ================= RESUME ================= -->
+<section id="resume">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">07 — Resume</span>
+      <h2 class="section-title">Professional <span class="grad-text">Resume</span></h2>
+      <p class="section-sub">My experience, technical expertise, projects, and education — all in one place.</p>
+    </div>
+    <div class="resume-grid">
+      <div class="resume-preview glass reveal" data-tilt>
+        <div class="rp-bar">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="fname" id="resume-filename">No resume uploaded yet</span>
+          <span style="flex:1"></span>
+          <a id="resume-open-btn" class="rp-open" href="#" target="_blank" rel="noopener" title="Open resume in a new tab">Open ↗</a>
+          <span class="mono" style="font-size:.64rem;color:var(--text-faint)">PDF</span>
+        </div>
+        <div class="rp-empty" id="resume-empty">
+          <div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg></div>
+            <p>Upload your resume PDF to preview and download it here.</p>
+            <code>abrar-a-resume.pdf</code>
+          </div>
+        </div>
+        <div id="resume-frame-wrap" style="display:none;flex:1;flex-direction:column"></div>
+      </div>
+      <div class="resume-side">
+        <div class="resume-note glass reveal" data-delay="1">
+          <h3>One page. Everything that matters.</h3>
+          <p>Explore my professional resume highlighting four internships, AI and Machine Learning experience, Generative AI skills, Data Analytics projects, and my academic background.</p>
+          <div class="resume-actions">
+            <button class="btn btn-primary magnetic" id="resume-download-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Download Resume
+            </button>
+            <button class="btn btn-ghost magnetic" id="resume-upload-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0L8 7m4-4 4 4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Upload / Replace
+            </button>
+          </div>
+          <input type="file" id="resume-file-input" accept="application/pdf" hidden>
+          <p class="resume-meta" id="resume-meta"></p>
+        </div>
+        <div class="resume-facts glass reveal" data-delay="2">
+          <h4>On the resume</h4>
+          <ul>
+            <li>Four internships across AI Engineering, Machine Learning and Data Analytics</li>
+            <li>Python, machine learning and Generative AI (LLMs, RAG, LangChain)</li>
+            <li>Power BI dashboards and data visualisation</li>
+            <li>B.Tech AI & Data Science, Class of 2027</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">08 — Contact</span>
+      <h2 class="section-title">Let's Build Something <span class="grad-text">Intelligent</span></h2>
+      <p class="section-sub">Open to AI Engineer opportunities, Machine Learning roles, Generative AI projects, and collaborations.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info glass reveal" data-delay="1" data-tilt>
+        <h3>Get in touch</h3>
+        <p>I'm actively looking for opportunities where I can contribute my AI, Machine Learning, Generative AI, and Data Analytics skills while continuing to grow as an AI Engineer. Let's connect and build intelligent solutions together.</p>
+        <div class="contact-rows">
+          <div class="contact-row">
+            <div class="cr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6L22 7"/></svg></div>
+            <div><div class="cr-l">Email</div><div class="cr-v"><a href="mailto:abrarrx65@gmail.com">abrarrx65@gmail.com</a></div></div>
+          </div>
+          <div class="contact-row">
+            <div class="cr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+            <div><div class="cr-l">Phone</div><div class="cr-v"><a href="tel:+916374154994">+91 6374154994</a></div></div>
+          </div>
+          <div class="contact-row">
+            <div class="cr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="cr-l">Location</div><div class="cr-v">India</div></div>
+          </div>
+          <div class="contact-row">
+            <div class="cr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <div><div class="cr-l">Availability</div><div class="cr-v" style="word-break:normal;color:var(--teal);font-size:.82rem;letter-spacing:.03em">OPEN TO AI ENGINEER OPPORTUNITIES</div></div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a class="social-btn magnetic" href="https://www.linkedin.com/in/abrar-a-269663332/" target="_blank" rel="noopener" aria-label="LinkedIn" data-social="linkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </a>
+          
+          <a class="social-btn magnetic" href="mailto:abrarrx65@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6L22 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form glass reveal" data-delay="2" id="contact-form" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="cf-name">Full Name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label for="cf-email">Email Address</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-field full">
+            <label for="cf-subject">Subject</label>
+            <input id="cf-subject" name="subject" type="text" placeholder="What's this about?" required>
+          </div>
+          <div class="form-field full">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" placeholder="Tell me about the opportunity or idea…" required></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary magnetic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            Send Message
+          </button>
+          <a href="https://www.linkedin.com/in/abrar-a-269663332/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Connect on LinkedIn</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container footer-inner">
+    <a class="nav-logo" href="#home"><span class="mark">A</span><span>Abrar A<small>AI Engineer</small></span></a>
+    <p>Designed & built with curiosity — <span class="mono">AI • Data • Code</span></p>
+    <p>© 2026 Abrar A · Bengaluru, India · <a class="footer-mail" href="mailto:abrarrx65@gmail.com">abrarrx65@gmail.com</a></p>
+  </div>
+</footer>
+
+<!-- ================= PROJECT DETAIL MODAL ================= -->
+<div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-label="Project details">
+  <div class="modal-panel wide">
+    <div class="modal-head">
+      <h3 id="pd-title">Project</h3>
+      <button class="modal-close" data-close="project-modal" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body" id="pd-body"><!-- rendered by JS --></div>
+  </div>
+</div>
+
+<!-- ================= MANAGE PROJECTS MODAL ================= -->
+<div class="modal" id="manage-modal" role="dialog" aria-modal="true" aria-label="Manage projects">
+  <div class="modal-panel wide">
+    <div class="modal-head">
+      <h3>Manage Projects</h3>
+      <button class="modal-close" data-close="manage-modal" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="mgmt-list" id="mgmt-list"><!-- rendered by JS --></div>
+      <div class="mgmt-divider" id="mgmt-divider">Add / edit a project</div>
+      <form id="project-form" novalidate>
+        <input type="hidden" id="pf-id">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="pf-name">Project Name *</label>
+            <input id="pf-name" type="text" placeholder="e.g. Crop Disease Classifier" required>
+          </div>
+          <div class="form-field">
+            <label for="pf-category">Project Category *</label>
+            <input id="pf-category" type="text" list="pf-cat-list" placeholder="e.g. Machine Learning" required>
+            <datalist id="pf-cat-list">
+              <option>Machine Learning</option><option>Deep Learning</option><option>Data Analytics</option>
+              <option>Data Visualization</option><option>Full Stack</option><option>Web App</option>
+              <option>UI/UX</option><option>Other</option>
+            </datalist>
+          </div>
+          <div class="form-field full">
+            <label for="pf-desc">Short Description *</label>
+            <input id="pf-desc" type="text" placeholder="One line shown on the project card" required>
+          </div>
+          <div class="form-field full">
+            <label for="pf-problem">Problem Statement</label>
+            <textarea id="pf-problem" placeholder="What problem does this project solve?"></textarea>
+          </div>
+          <div class="form-field full">
+            <label for="pf-solution">Solution</label>
+            <textarea id="pf-solution" placeholder="How does your project solve it?"></textarea>
+          </div>
+          <div class="form-field">
+            <label for="pf-tech">Technologies <span class="f-hint">— comma separated</span></label>
+            <input id="pf-tech" type="text" placeholder="Python, Pandas, scikit-learn">
+          </div>
+          <div class="form-field">
+            <label for="pf-features">Key Features <span class="f-hint">— one per line</span></label>
+            <textarea id="pf-features" placeholder="Model training pipeline
+Interactive dashboard"></textarea>
+          </div>
+          <div class="form-field">
+            <label for="pf-github">GitHub URL</label>
+            <input id="pf-github" type="url" placeholder="https://github.com/…">
+          </div>
+          <div class="form-field">
+            <label for="pf-demo">Live Demo URL</label>
+            <input id="pf-demo" type="url" placeholder="https://…">
+          </div>
+          <div class="form-field">
+            <label for="pf-video">Video / Demo URL</label>
+            <input id="pf-video" type="url" placeholder="https://www.youtube.com/embed/…">
+          </div>
+          <div class="form-field">
+            <label for="pf-date">Project Date</label>
+            <input id="pf-date" type="month">
+          </div>
+          <div class="form-field">
+            <label for="pf-image-url">Project Image URL <span class="f-hint">— or upload below</span></label>
+            <input id="pf-image-url" type="url" placeholder="https://…/cover.png">
+          </div>
+          <div class="form-field">
+            <label for="pf-image-file">Upload Project Image</label>
+            <input id="pf-image-file" type="file" accept="image/*">
+          </div>
+          <div class="form-field full">
+            <label for="pf-shots">Project Screenshots <span class="f-hint">— select one or more images</span></label>
+            <input id="pf-shots" type="file" accept="image/*" multiple>
+            <div class="shot-thumbs" id="pf-shots-thumbs"></div>
+          </div>
+        </div>
+        <div class="form-actions-row">
+          <button type="submit" class="btn btn-primary" id="pf-save">Save Project</button>
+          <button type="button" class="btn btn-ghost" id="pf-reset">Clear Form</button>
+        </div>
+      </form>
+      <p class="f-hint" style="margin-top:14px">Projects are stored in this browser (localStorage) — the data layer is isolated, so it can be swapped for Supabase or Firebase later without touching the UI.</p>
+    </div>
+  </div>
+</div>
+
+<div id="toast-wrap" aria-live="polite"></div>
+
+<!-- Three.js r160 — bundled locally so the project runs offline.
+     If the local file is missing, it falls back to the CDN automatically. -->
+<script src="vendor/three.min.js"></script>
+<script>if (typeof THREE === "undefined") { document.write('<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"><\/script>'); }</script>
+<script>
+/* ============================================================
+   CORE — data, utilities, navigation, scroll & micro-interactions
+   Data is kept separate from UI so it can later be swapped for
+   a database (Supabase / Firebase) without touching components.
+   ============================================================ */
+'use strict';
+
+/* ---------------- Site data (single source of truth) ---------------- */
+const SITE_DATA = {
+  stats: [
+    { num: '4+', label: 'Internships' },
+    { num: '3+', label: 'AI/ML Solutions' },
+    { num: '10+', label: 'Datasets Analyzed' },
+    { num: '5+', label: 'Power BI Dashboards' }
+  ],
+  skills: [
+    {
+      cat: 'Programming Languages', name: 'Core Language',
+      icon: 'code',
+      tags: ['Python']
+    },
+    {
+      cat: 'AI & Generative AI', name: 'Intelligent Systems',
+      icon: 'sparkles',
+      tags: ['Artificial Intelligence', 'Generative AI', 'Agentic AI', 'AI Agents', 'Large Language Models (LLMs)', 'Natural Language Processing (NLP)', 'Prompt Engineering', 'Retrieval-Augmented Generation (RAG)', 'LangChain', 'LangGraph', 'OpenAI API', 'AI Automation']
+    },
+    {
+      cat: 'Machine Learning & Deep Learning', name: 'Model Building',
+      icon: 'brain',
+      tags: ['Machine Learning', 'Deep Learning', 'TensorFlow', 'PyTorch', 'Scikit-learn', 'Hugging Face', 'Model Development', 'Model Evaluation', 'Model Optimization']
+    },
+    {
+      cat: 'Python Libraries', name: 'Data Toolkit',
+      icon: 'layers',
+      tags: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn']
+    },
+    {
+      cat: 'Data Analytics & Data Science', name: 'Analysis Pipeline',
+      icon: 'chart',
+      tags: ['Data Analysis', 'Data Cleaning', 'Data Preprocessing', 'Data Wrangling', 'Data Transformation', 'Data Validation', 'Exploratory Data Analysis', 'Statistical Analysis', 'Feature Engineering', 'Reporting']
+    },
+    {
+      cat: 'Data Visualization & Business Intelligence', name: 'Insights & Dashboards',
+      icon: 'dashboard',
+      tags: ['Power BI', 'Power Query', 'Microsoft Excel', 'Dashboard Development', 'Interactive Dashboards', 'Data Visualization', 'Business Intelligence']
+    },
+    {
+      cat: 'Web Development & Deployment', name: 'Apps & Deployment',
+      icon: 'globe',
+      tags: ['FastAPI', 'Streamlit', 'GitHub']
+    },
+    {
+      cat: 'Development Tools', name: 'Daily Workflow',
+      icon: 'wrench',
+      tags: ['Jupyter Notebook', 'Google Colab', 'VS Code', 'Git', 'Figma']
+    }
+  ],
+  experience: [
+    {
+      org: 'MINAH TECH', role: 'AI Engineer Intern',
+      start: 'Sep 2026', end: 'Nov 2026',
+      loc: 'India',
+      desc: 'AI engineering internship focused on Python-based AI and Generative AI development.',
+      accent: 'teal'
+    },
+    {
+      org: 'ORVIONAR', role: 'AI Engineer Intern',
+      start: 'Jun 2026', end: 'Aug 2026',
+      loc: 'Bengaluru, Karnataka, India',
+      bullets: [
+        'Developed and implemented 3+ AI/ML solutions in Python; conducted preprocessing, feature engineering and model evaluation, improving model accuracy by 15%.',
+        'Analyzed datasets using Pandas, NumPy and Excel across 5+ ML projects with a 4-member team, boosting accuracy by 10%.'
+      ],
+      accent: 'gold'
+    },
+    {
+      org: 'ORVIONAR', role: 'Data Analyst Intern',
+      start: 'Jan 2026', end: 'Apr 2026',
+      loc: 'Bengaluru, Karnataka, India',
+      bullets: [
+        'Collected, cleaned and analyzed data from 10+ datasets using Python, Excel and SQL; created 5+ interactive Power BI dashboards.',
+        'Delivered 8+ data visualizations for 3+ business decisions and improved data quality by 15%.'
+      ],
+      accent: 'teal'
+    },
+    {
+      org: 'Merida Tech Minds', role: 'AI & ML Intern',
+      start: 'Jun 2025', end: 'Jul 2025',
+      loc: 'Bengaluru, Karnataka, India',
+      bullets: [
+        'Assisted in developing 2+ ML models in Python; conducted preprocessing, visualization and EDA on 5+ real-world datasets.',
+        'Applied AI concepts to 2+ real-world projects with a 3-member team, improving model accuracy by 10%.'
+      ],
+      accent: 'gold'
+    }
+  ],
+  highlights: [
+    { num: '4+', icon: 'briefcase', title: 'Internships Completed', text: 'Hands-on experience across AI Engineering, Machine Learning and Data Analytics.' },
+    { num: '3+', icon: 'brain', title: 'AI/ML Solutions', text: 'Developed AI and Machine Learning solutions using Python.' },
+    { num: '10+', icon: 'database', title: 'Datasets Analyzed', text: 'Worked with real-world datasets using Python, Pandas, NumPy and Excel.' },
+    { num: '5+', icon: 'dashboard', title: 'Power BI Dashboards', text: 'Created interactive dashboards and business intelligence reports.' },
+    { num: '8+', icon: 'chart', title: 'Data Visualizations', text: 'Developed visualizations to identify patterns, trends and insights.' },
+    { num: '4', icon: 'globe', title: 'Languages', text: 'English, Tamil, Hindi and Urdu.' }
+  ]
+};
+
+/* ---------------- Icon library (inline SVG, currentColor) ---------------- */
+const ICONS = {
+  sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3Z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg>',
+  wrench: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>',
+  code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>',
+  brain: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 0 0-3 3v.2A3 3 0 0 0 6 11v1a3 3 0 0 0-1 5.7A3 3 0 0 0 8 21h1a2 2 0 0 0 2-2V8a1 1 0 0 1 1-1 1 1 0 0 1 1 1v11a2 2 0 0 0 2 2h1a3 3 0 0 0 3-3.3A3 3 0 0 0 18 12v-1a3 3 0 0 0-3-2.8V8a3 3 0 0 0-3-3Z"/></svg>',
+  chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v-4M12 15V7M17 15v-7"/></svg>',
+  layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg>',
+  database: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+  palette: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.6-.2-1.1-.6-1.5-.4-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2h2.4a4.8 4.8 0 0 0 4.8-5A10.2 10.2 0 0 0 12 2Z"/></svg>',
+  video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.2 3.1a.5.5 0 0 0 .8-.4V8.3a.5.5 0 0 0-.8-.4L16 11"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>',
+  briefcase: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>',
+  dashboard: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg>',
+  edit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3Z"/></svg>',
+  trash: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6h14Z"/></svg>',
+  github: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>',
+  external: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
+  folder: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9L9.6 3.9A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>'
+};
+
+/* ---------------- Utilities ---------------- */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const ESC_MAP = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ESC_MAP[c]);
+const isMobile = () => window.matchMedia('(max-width: 820px)').matches;
+const isTouch = () => window.matchMedia('(hover: none)').matches;
+const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function toast(msg, warn = false) {
+  const wrap = $('#toast-wrap');
+  if (!wrap) return;
+  const el = document.createElement('div');
+  el.className = 'toast' + (warn ? ' warn' : '');
+  el.innerHTML = '<span class="t-dot"></span><span>' + esc(msg) + '</span>';
+  wrap.appendChild(el);
+  setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 350); }, 3200);
+}
+
+/* ---------------- Render: stats, skills, timeline, highlights ---------------- */
+function renderStats() {
+  $('#stats-grid').innerHTML = SITE_DATA.stats.map((s, i) => `
+    <div class="stat-card glass reveal" data-tilt data-delay="${i % 4}">
+      <div class="stat-num">${esc(s.num)}</div>
+      <div class="stat-label">${esc(s.label)}</div>
+    </div>`).join('');
+}
+
+function renderSkills() {
+  $('#skills-grid').innerHTML = SITE_DATA.skills.map((s, i) => `
+    <div class="skill-card glass reveal" data-tilt data-delay="${i % 3}">
+      <div class="skill-icon">${ICONS[s.icon] || ICONS.code}</div>
+      <div class="skill-cat">${esc(s.cat)}</div>
+      <h3>${esc(s.name)}</h3>
+      <div class="skill-tags">${s.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    </div>`).join('');
+}
+
+function renderTimeline() {
+  const tl = $('#timeline');
+  SITE_DATA.experience.forEach(x => {
+    const item = document.createElement('div');
+    item.className = 'tl-item';
+    item.innerHTML = `
+      <span class="tl-node"></span>
+      <div class="tl-card glass" data-tilt>
+        <div class="tl-date">${esc(x.start)} – ${esc(x.end)}</div>
+        <h3>${esc(x.role)}</h3>
+        <div class="tl-org">${esc(x.org)}</div>
+        <div class="tl-loc">${esc(x.loc)}</div>
+        ${x.bullets ? '<ul class="tl-bullets">' + x.bullets.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>' : '<p class="tl-desc">' + esc(x.desc) + '</p>'}
+      </div>`;
+    tl.appendChild(item);
+  });
+}
+
+function renderHighlights() {
+  $('#highlights-grid').innerHTML = SITE_DATA.highlights.map((h, i) => `
+    <div class="hl-card glass reveal" data-tilt data-delay="${i % 4}">
+      <div class="hl-dot">${ICONS[h.icon] || ICONS.briefcase}</div>
+      <div><div class="hl-num">${esc(h.num)}</div><h4>${esc(h.title)}</h4><p>${esc(h.text)}</p></div>
+    </div>`).join('');
+}
+
+/* ---------------- Navigation ---------------- */
+function initNav() {
+  const burger = $('#hamburger');
+  const menu = $('#mobile-menu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  $$('#mobile-menu a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open'); burger.classList.remove('open');
+  }));
+
+  // Active section highlighting
+  const links = [...$$('.nav-links a'), ...$$('#mobile-menu a')];
+  const sections = ['home', 'about', 'skills', 'experience', 'projects', 'education', 'resume', 'contact']
+    .map(id => document.getElementById(id)).filter(Boolean);
+  const sectionObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const id = '#' + e.target.id;
+      links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === id));
+    });
+  }, { rootMargin: '-38% 0px -55% 0px' });
+  sections.forEach(s => sectionObs.observe(s));
+}
+
+/* ---------------- Scroll: progress, timeline fill, parallax ---------------- */
+function initScrollFX() {
+  const bar = $('#scroll-progress');
+  const tlFill = $('#tl-fill');
+  const tlItems = $$('.tl-item');
+  let ticking = false;
+
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const p = max > 0 ? Math.min(1, scrollY / max) : 0;
+      bar.style.width = (p * 100).toFixed(2) + '%';
+
+      // Timeline fill + node glow
+      const tl = $('#timeline');
+      if (tl) {
+        const r = tl.getBoundingClientRect();
+        const focus = innerHeight * 0.72;
+        const fill = Math.max(0, Math.min(1, (focus - r.top) / r.height));
+        tlFill.style.height = (fill * 100).toFixed(1) + '%';
+        tlItems.forEach(item => {
+          const ir = item.getBoundingClientRect();
+          item.classList.toggle('lit', ir.top < focus);
+        });
+      }
+      ticking = false;
+    });
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
+
+/* ---------------- Reveal on scroll ---------------- */
+function initReveals() {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
+  $$('.reveal, .tl-item').forEach(el => obs.observe(el));
+}
+
+/* ---------------- 3D tilt cards (subtle, desktop only) ---------------- */
+function initTilt() {
+  if (isTouch() || prefersReduced()) return;
+  document.addEventListener('pointermove', (e) => {
+    const card = e.target.closest('[data-tilt]');
+    $$('.tilting').forEach(el => { if (el !== card) resetTilt(el); });
+    if (!card) return;
+    const r = card.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    const py = (e.clientY - r.top) / r.height - 0.5;
+    const max = 7;
+    card.classList.add('tilting');
+    card.style.transform =
+      `perspective(900px) rotateX(${(-py * max).toFixed(2)}deg) rotateY(${(px * max).toFixed(2)}deg) translateZ(10px)`;
+  });
+  document.addEventListener('pointerout', (e) => {
+    const card = e.target.closest('[data-tilt]');
+    if (card && !card.contains(e.relatedTarget)) resetTilt(card);
+  });
+  function resetTilt(el) {
+    el.classList.remove('tilting');
+    el.style.transform = '';
+  }
+}
+
+/* ---------------- Magnetic buttons ---------------- */
+function initMagnetic() {
+  if (isTouch() || prefersReduced()) return;
+  $$('.magnetic').forEach(el => {
+    el.addEventListener('pointermove', (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left - r.width / 2) / (r.width / 2);
+      const y = (e.clientY - r.top - r.height / 2) / (r.height / 2);
+      el.style.transform = `translate(${(x * 5).toFixed(1)}px, ${(y * 4).toFixed(1)}px)`;
+    });
+    el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+  });
+}
+
+/* ---------------- Cursor-following light (CSS var driven) ---------------- */
+function initCursorLight() {
+  if (isTouch() || prefersReduced()) return;
+  const root = document.documentElement;
+  let tx = innerWidth / 2, ty = innerHeight * 0.3, cx = tx, cy = ty;
+  addEventListener('pointermove', (e) => { tx = e.clientX; ty = e.clientY; }, { passive: true });
+  (function loop() {
+    cx += (tx - cx) * 0.09; cy += (ty - cy) * 0.09;
+    root.style.setProperty('--mx', cx.toFixed(1) + 'px');
+    root.style.setProperty('--my', cy.toFixed(1) + 'px');
+    requestAnimationFrame(loop);
+  })();
+}
+
+/* ---------------- Modals ---------------- */
+function openModal(id) {
+  const m = document.getElementById(id);
+  if (!m) return;
+  m.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(id) {
+  const m = document.getElementById(id);
+  if (!m) return;
+  m.classList.remove('open');
+  if (!$$('.modal.open').length) document.body.style.overflow = '';
+}
+function initModals() {
+  document.addEventListener('click', (e) => {
+    const closer = e.target.closest('[data-close]');
+    if (closer) { closeModal(closer.dataset.close); return; }
+    if (e.target.classList.contains('modal')) closeModal(e.target.id);
+  });
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') $$('.modal.open').forEach(m => closeModal(m.id));
+  });
+}
+
+</script>
+<script>
+/* ============================================================
+   3D SCENE — neural network sphere hero visual (Three.js)
+   Performance-first: lightweight geometry, capped pixel ratio,
+   reduced particle counts on mobile, graceful 2D fallback.
+   ============================================================ */
+'use strict';
+
+(function initHeroScene() {
+  const mount = document.getElementById('hero-3d');
+  const visual = document.getElementById('hero-visual');
+  if (!mount || !visual) return;
+
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mobile = window.matchMedia('(max-width: 820px)').matches;
+
+  // Detect WebGL support
+  function webglOK() {
+    try {
+      const c = document.createElement('canvas');
+      return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl')));
+    } catch (e) { return false; }
+  }
+
+  // Three.js loaded from CDN; if missing or no WebGL -> CSS fallback
+  if (typeof THREE === 'undefined' || !webglOK()) {
+    visual.classList.add('no-webgl');
+    return;
+  }
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(50, mount.clientWidth / mount.clientHeight, 0.1, 100);
+  camera.position.set(0, 0, 8.4);
+
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+  } catch (e) {
+    visual.classList.add('no-webgl');
+    return;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, mobile ? 1.5 : 2));
+  renderer.setSize(mount.clientWidth, mount.clientHeight);
+  mount.appendChild(renderer.domElement);
+
+  const world = new THREE.Group();
+  scene.add(world);
+
+  const VIOLET = 0x2dd4bf, ORANGE = 0xf2c14e, DEEP = 0x0d9488;
+
+  /* ---------- Neural network sphere: nodes + connections ---------- */
+  const NODE_COUNT = mobile ? 70 : 130;
+  const RADIUS = 2.5;
+  const positions = [];
+  const pts = [];
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  for (let i = 0; i < NODE_COUNT; i++) {
+    const y = 1 - (i / (NODE_COUNT - 1)) * 2;
+    const rad = Math.sqrt(1 - y * y);
+    const th = golden * i;
+    const p = new THREE.Vector3(Math.cos(th) * rad * RADIUS, y * RADIUS, Math.sin(th) * rad * RADIUS);
+    pts.push(p);
+    positions.push(p.x, p.y, p.z);
+  }
+  // Connections between nearby nodes
+  const linePos = [];
+  const lineCols = [];
+  const cA = new THREE.Color(VIOLET), cB = new THREE.Color(ORANGE);
+  const maxDist = mobile ? 1.35 : 1.15;
+  for (let i = 0; i < NODE_COUNT; i++) {
+    for (let j = i + 1; j < NODE_COUNT; j++) {
+      if (pts[i].distanceTo(pts[j]) < maxDist) {
+        linePos.push(pts[i].x, pts[i].y, pts[i].z, pts[j].x, pts[j].y, pts[j].z);
+        const t = Math.random();
+        const c = cA.clone().lerp(cB, t);
+        lineCols.push(c.r, c.g, c.b, c.r, c.g, c.b);
+      }
+    }
+  }
+  const lineGeo = new THREE.BufferGeometry();
+  lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(linePos, 3));
+  lineGeo.setAttribute('color', new THREE.Float32BufferAttribute(lineCols, 3));
+  const lines = new THREE.LineSegments(lineGeo, new THREE.LineBasicMaterial({
+    vertexColors: true, transparent: true, opacity: 0.34, blending: THREE.AdditiveBlending, depthWrite: false
+  }));
+  world.add(lines);
+
+  // Glowing nodes
+  const nodeGeo = new THREE.BufferGeometry();
+  nodeGeo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+  const nodeMat = new THREE.PointsMaterial({
+    color: VIOLET, size: mobile ? 0.085 : 0.07, transparent: true, opacity: 0.95,
+    blending: THREE.AdditiveBlending, depthWrite: false
+  });
+  world.add(new THREE.Points(nodeGeo, nodeMat));
+
+  // Inner core — glowing energy center
+  const core = new THREE.Mesh(
+    new THREE.IcosahedronGeometry(0.85, 1),
+    new THREE.MeshBasicMaterial({ color: DEEP, wireframe: true, transparent: true, opacity: 0.5 })
+  );
+  world.add(core);
+  const coreGlow = new THREE.Mesh(
+    new THREE.SphereGeometry(0.5, 24, 24),
+    new THREE.MeshBasicMaterial({ color: ORANGE, transparent: true, opacity: 0.85, blending: THREE.AdditiveBlending })
+  );
+  world.add(coreGlow);
+
+  /* ---------- Orbital ring system ---------- */
+  function makeRing(radius, color, opacity, tiltX, tiltZ) {
+    const g = new THREE.RingGeometry(radius, radius + 0.028, 90);
+    const m = new THREE.MeshBasicMaterial({ color, transparent: true, opacity, side: THREE.DoubleSide });
+    const mesh = new THREE.Mesh(g, m);
+    mesh.rotation.x = tiltX; mesh.rotation.z = tiltZ;
+    return mesh;
+  }
+  const orbits = new THREE.Group();
+  const ring1 = makeRing(3.5, VIOLET, 0.5, Math.PI / 2.25, 0.18);
+  const ring2 = makeRing(4.15, ORANGE, 0.34, Math.PI / 1.85, -0.32);
+  const ring3 = makeRing(3.85, DEEP, 0.4, Math.PI / 2.6, 0.55);
+  orbits.add(ring1, ring2, ring3);
+  // Small satellites travelling the orbits
+  const sats = [];
+  [[ring1, 3.5], [ring2, 4.15], [ring3, 3.85]].forEach(([ring, r], idx) => {
+    const sat = new THREE.Mesh(
+      new THREE.SphereGeometry(0.07, 12, 12),
+      new THREE.MeshBasicMaterial({ color: idx === 1 ? ORANGE : VIOLET, blending: THREE.AdditiveBlending })
+    );
+    ring.add(sat);
+    sats.push({ sat, r, speed: 0.35 + idx * 0.14, phase: Math.random() * Math.PI * 2, ring });
+  });
+  world.add(orbits);
+
+  /* ---------- Ambient data particles ---------- */
+  const PCOUNT = mobile ? 140 : 320;
+  const pArr = new Float32Array(PCOUNT * 3);
+  const pSeed = new Float32Array(PCOUNT);
+  for (let i = 0; i < PCOUNT; i++) {
+    pArr[i * 3] = (Math.random() - 0.5) * 22;
+    pArr[i * 3 + 1] = (Math.random() - 0.5) * 14;
+    pArr[i * 3 + 2] = (Math.random() - 0.5) * 12 - 3;
+    pSeed[i] = Math.random();
+  }
+  const pGeo = new THREE.BufferGeometry();
+  pGeo.setAttribute('position', new THREE.BufferAttribute(pArr, 3));
+  const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({
+    color: 0xbfeee6, size: 0.035, transparent: true, opacity: 0.55,
+    blending: THREE.AdditiveBlending, depthWrite: false
+  }));
+  scene.add(particles);
+
+  /* ---------- Mouse-follow perspective ---------- */
+  let mouseX = 0, mouseY = 0, smX = 0, smY = 0;
+  addEventListener('pointermove', (e) => {
+    mouseX = (e.clientX / innerWidth) * 2 - 1;
+    mouseY = (e.clientY / innerHeight) * 2 - 1;
+  }, { passive: true });
+
+  /* ---------- Parallax on scroll ---------- */
+  let scrollY = 0;
+  addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive: true });
+
+  /* ---------- Resize ---------- */
+  addEventListener('resize', () => {
+    const w = mount.clientWidth, h = mount.clientHeight;
+    if (!w || !h) return;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  /* ---------- Pause when off-screen (battery / CPU friendly) ---------- */
+  let visible = true;
+  const visObs = new IntersectionObserver((en) => { visible = en[0].isIntersecting; }, { threshold: 0.02 });
+  visObs.observe(mount);
+
+  /* ---------- Animation loop ---------- */
+  const clock = new THREE.Clock();
+  const targetFPS = mobile ? 30 : 60;
+  let frameGap = 1000 / targetFPS, last = 0;
+
+  function animate(t) {
+    requestAnimationFrame(animate);
+    if (!visible) return;
+    if (t - last < frameGap - 0.5) return; // fps cap on mobile
+    last = t;
+
+    const el = clock.getElapsedTime();
+    const k = reduced ? 0.25 : 1;
+
+    // Gentle rotation + mouse influence
+    smX += (mouseX - smX) * 0.04;
+    smY += (mouseY - smY) * 0.04;
+    world.rotation.y = el * 0.14 * k + smX * 0.45;
+    world.rotation.x = smY * 0.3 + Math.sin(el * 0.4) * 0.05;
+    camera.position.x = smX * 0.55;
+    camera.position.y = -smY * 0.4;
+    camera.lookAt(0, 0, 0);
+
+    // Breathing core
+    const s = 1 + Math.sin(el * 1.6) * 0.06;
+    coreGlow.scale.setScalar(s);
+    core.rotation.y = -el * 0.3;
+
+    // Orbit satellites
+    sats.forEach(({ sat, r, speed, phase }) => {
+      const a = el * speed * k + phase;
+      sat.position.set(Math.cos(a) * r, Math.sin(a) * r, 0);
+    });
+
+    // Particle drift (only y, cheap)
+    const pos = particles.geometry.attributes.position;
+    for (let i = 0; i < PCOUNT; i++) {
+      pos.array[i * 3 + 1] += Math.sin(el * 0.5 + pSeed[i] * 6.28) * 0.0016;
+    }
+    pos.needsUpdate = true;
+
+    // Scroll parallax: scene recedes slightly as you leave the hero
+    const heroH = visual.closest('.hero').offsetHeight || 800;
+    const depth = Math.min(1, scrollY / heroH);
+    world.position.y = depth * 1.4;
+    particles.position.y = depth * -2.2;
+
+    renderer.render(scene, camera);
+  }
+  requestAnimationFrame(animate);
+})();
+
+</script>
+<script>
+/* ============================================================
+   APP — projects CRUD (localStorage data layer), resume,
+   uploads, contact and bootstrapping.
+   The ProjectStore is fully isolated: swap `load/save` for
+   Supabase/Firebase calls later and the UI keeps working.
+   ============================================================ */
+'use strict';
+
+/* ---------------- Storage helpers ---------------- */
+const LS = {
+  get(key, fallback) {
+    try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+    catch (e) { return fallback; }
+  },
+  set(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+    catch (e) { return false; }
+  },
+  del(key) { try { localStorage.removeItem(key); } catch (e) {} }
+};
+
+/* Downscale + compress an image file to a data URL (keeps localStorage small) */
+function compressImage(file, maxW = 1280, quality = 0.82) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () => reject(new Error('Could not read file'));
+    reader.onload = () => {
+      const img = new Image();
+      img.onerror = () => reject(new Error('Invalid image'));
+      img.onload = () => {
+        const scale = Math.min(1, maxW / img.width);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL('image/jpeg', quality));
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+/* ============================================================
+   PROJECT STORE — data layer (localStorage now, DB later)
+   ============================================================ */
+const DEFAULT_PROJECTS = [
+  {
+    id: 'seed-course-recommendation',
+    name: 'AI-Based Course Recommendation & Prediction System',
+    category: 'Machine Learning',
+    date: '',
+    description: 'An AI system that recommends suitable courses and predicts learner outcomes from profile and performance data.',
+    problem: '', solution: '', tech: [], features: [], github: '', demo: '', video: '',
+    image: '', screenshots: [], createdAt: ''
+  },
+  {
+    id: 'seed-bi-dashboard',
+    name: 'Company Data Analysis & Business Intelligence Dashboard',
+    category: 'Data Analytics',
+    date: '',
+    description: 'A business intelligence dashboard that analyses company data to surface trends, patterns and decision-ready insights.',
+    problem: '', solution: '', tech: [], features: [], github: '', demo: '', video: '',
+    image: '', screenshots: [], createdAt: ''
+  },
+  {
+    id: 'seed-uiux-interfaces',
+    name: 'UI/UX Design – Web & Mobile Application Interfaces',
+    category: 'UI/UX',
+    date: '',
+    description: 'Interface design work for web and mobile applications, covering layout structure, visual hierarchy and user flow.',
+    problem: '', solution: '', tech: [], features: [], github: '', demo: '', video: '',
+    image: '', screenshots: [], createdAt: ''
+  }
+];
+
+const ProjectStore = {
+  KEY: 'abrar_projects_v1',
+  _mem: null,
+  load() {
+    if (this._mem === null) {
+      const stored = LS.get(this.KEY, null);
+      this._mem = stored && stored.length ? stored : DEFAULT_PROJECTS.map(p => Object.assign({}, p));
+    }
+    return this._mem;
+  },
+  save() {
+    const ok = LS.set(this.KEY, this._mem);
+    if (!ok) toast('Storage is full — try smaller images (URLs instead of uploads).', true);
+    return ok;
+  },
+  all() { return this.load(); },
+  get(id) { return this.load().find(p => p.id === id); },
+  add(data) {
+    const list = this.load();
+    const p = Object.assign({ id: 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) }, data);
+    list.unshift(p); this.save(); return p;
+  },
+  update(id, data) {
+    const list = this.load();
+    const i = list.findIndex(p => p.id === id);
+    if (i === -1) return null;
+    list[i] = Object.assign({}, list[i], data, { id });
+    this.save(); return list[i];
+  },
+  remove(id) {
+    this._mem = this.load().filter(p => p.id !== id);
+    this.save();
+  }
+};
+
+/* ============================================================
+   PROJECTS UI
+   ============================================================ */
+let currentFilter = 'All';
+
+function projectPlaceholder(p) {
+  const initials = (p.name || 'P').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  return '<div class="ph"><span>' + esc(initials) + '</span></div>';
+}
+
+function renderProjects() {
+  const grid = $('#projects-grid');
+  const projects = ProjectStore.all();
+  renderFilterPills(projects);
+
+  const shown = currentFilter === 'All' ? projects : projects.filter(p => p.category === currentFilter);
+  if (!projects.length) {
+    grid.innerHTML = `
+      <div class="empty-state">
+        <div class="es-icon">${ICONS.folder}</div>
+        <h3>No projects yet</h3>
+        <p>This is your showcase. Add your first project — name, problem, solution, tech stack, links and screenshots — and it appears here instantly.</p>
+        <button class="btn btn-primary magnetic" onclick="openManage()">Add Your First Project</button>
+      </div>`;
+    initMagnetic();
+    return;
+  }
+  if (!shown.length) {
+    grid.innerHTML = '<div class="empty-state"><h3>Nothing in this category yet</h3><p style="margin-top:10px">Try another filter or add a new project.</p></div>';
+    return;
+  }
+  grid.innerHTML = shown.map(p => {
+    const media = p.image
+      ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy">'
+      : projectPlaceholder(p);
+    const tech = (p.tech || []).slice(0, 4).map(t => '<span class="tag">' + esc(t) + '</span>').join('');
+    const more = (p.tech || []).length > 4 ? '<span class="tag">+' + (p.tech.length - 4) + '</span>' : '';
+    return `
+    <article class="project-card glass reveal in" data-tilt>
+      <div class="pc-media">${media}<span class="pc-cat">${esc(p.category || 'Project')}</span></div>
+      <div class="pc-body">
+        <h3>${esc(p.name)}</h3>
+        <div class="pc-date mono">${esc(p.date || '')}</div>
+        <p class="pc-desc">${esc(p.description || '')}</p>
+        <div class="pc-tech">${tech}${more}</div>
+        <div class="pc-actions">
+          <button class="mini-btn accent" data-view="${p.id}">${ICONS.eye}View Project</button>
+          ${p.github ? '<a class="mini-btn" href="' + esc(p.github) + '" target="_blank" rel="noopener">' + ICONS.github + 'GitHub</a>' : ''}
+          ${p.demo ? '<a class="mini-btn" href="' + esc(p.demo) + '" target="_blank" rel="noopener">' + ICONS.external + 'Live Demo</a>' : ''}
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+function renderFilterPills(projects) {
+  const cats = ['All', ...new Set(projects.map(p => p.category).filter(Boolean))];
+  $('#filter-pills').innerHTML = cats.map(c =>
+    '<button class="pill' + (c === currentFilter ? ' active' : '') + '" data-filter="' + esc(c) + '">' + esc(c) + '</button>'
+  ).join('');
+}
+
+/* ---------------- Project detail (case study modal) ---------------- */
+function openProject(id) {
+  const p = ProjectStore.get(id);
+  if (!p) return;
+  $('#pd-title').textContent = p.name;
+  const media = p.image
+    ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '">'
+    : '<div class="ph"><span>' + esc((p.name || 'P').slice(0, 2).toUpperCase()) + '</span></div>';
+  const shots = (p.screenshots || []).map(s => '<img src="' + esc(s) + '" alt="screenshot" loading="lazy">').join('');
+  const features = (p.features || []).map(f => '<li>' + esc(f) + '</li>').join('');
+  const tech = (p.tech || []).map(t => '<span class="tag">' + esc(t) + '</span>').join('');
+  const block = (title, body) => body ? '<div class="pd-block"><h4>' + title + '</h4>' + body + '</div>' : '';
+  $('#pd-body').innerHTML = `
+    <div class="pd-hero">${media}</div>
+    <div class="pd-top">
+      <div>
+        <h3 style="font-size:1.5rem">${esc(p.name)}</h3>
+        <p style="color:var(--text-dim);margin-top:6px;max-width:60ch">${esc(p.description || '')}</p>
+      </div>
+      <div class="badges">
+        <span class="pc-cat" style="position:static">${esc(p.category || 'Project')}</span>
+        ${p.date ? '<span class="pc-cat" style="position:static">' + esc(p.date) + '</span>' : ''}
+      </div>
+    </div>
+    <div class="pd-cols">
+      <div>
+        ${block('Problem Statement', p.problem ? '<p>' + esc(p.problem) + '</p>' : '')}
+        ${block('Solution', p.solution ? '<p>' + esc(p.solution) + '</p>' : '')}
+        ${block('Key Features', features ? '<ul>' + features + '</ul>' : '')}
+        ${block('Screenshots', shots ? '<div class="pd-shots">' + shots + '</div>' : '')}
+        ${block('Video / Demo', p.video ? '<div class="pd-video"><iframe src="' + esc(p.video) + '" allowfullscreen loading="lazy" title="Project demo video"></iframe></div>' : '')}
+      </div>
+      <aside class="pd-side">
+        <div class="glass">
+          <h5>Technologies Used</h5>
+          <div class="skill-tags">${tech || '<span class="tag">—</span>'}</div>
+        </div>
+        <div class="glass">
+          <h5>Links</h5>
+          <div class="pd-links">
+            ${p.github ? '<a class="mini-btn" style="justify-content:center" href="' + esc(p.github) + '" target="_blank" rel="noopener">' + ICONS.github + 'GitHub Repository</a>' : ''}
+            ${p.demo ? '<a class="mini-btn accent" style="justify-content:center" href="' + esc(p.demo) + '" target="_blank" rel="noopener">' + ICONS.external + 'Live Demo</a>' : ''}
+            ${p.developer ? '<span class="f-hint">Developer: ' + esc(p.developer) + '</span>' : ''}
+            ${!p.github && !p.demo ? '<span class="f-hint">Links will appear here once added.</span>' : ''}
+          </div>
+        </div>
+      </aside>
+    </div>`;
+  openModal('project-modal');
+}
+
+/* ============================================================
+   MANAGE PROJECTS (add / edit / delete / update)
+   ============================================================ */
+function openManage() {
+  renderMgmtList();
+  openModal('manage-modal');
+}
+
+function renderMgmtList() {
+  const list = ProjectStore.all();
+  const el = $('#mgmt-list');
+  if (!list.length) {
+    el.innerHTML = '<p class="f-hint" style="font-size:.85rem">No projects yet — add your first one below.</p>';
+    return;
+  }
+  el.innerHTML = list.map(p => `
+    <div class="mgmt-row">
+      <div>
+        <div class="mr-name">${esc(p.name)}</div>
+        <div class="mr-cat">${esc(p.category || 'Uncategorized')} · added ${esc((p.createdAt || '').slice(0, 10))}</div>
+      </div>
+      <div class="mr-actions">
+        <button class="icon-btn" title="View" data-view="${p.id}">${ICONS.eye}</button>
+        <button class="icon-btn" title="Edit" data-edit="${p.id}">${ICONS.edit}</button>
+        <button class="icon-btn danger" title="Delete" data-del="${p.id}">${ICONS.trash}</button>
+      </div>
+    </div>`).join('');
+}
+
+function fillForm(p) {
+  $('#pf-id').value = p ? p.id : '';
+  $('#pf-name').value = p ? p.name : '';
+  $('#pf-category').value = p ? p.category : '';
+  $('#pf-desc').value = p ? p.description : '';
+  $('#pf-problem').value = p ? p.problem : '';
+  $('#pf-solution').value = p ? p.solution : '';
+  $('#pf-tech').value = p ? (p.tech || []).join(', ') : '';
+  $('#pf-features').value = p ? (p.features || []).join('\n') : '';
+  $('#pf-github').value = p ? p.github : '';
+  $('#pf-demo').value = p ? p.demo : '';
+  $('#pf-video').value = p ? p.video : '';
+  $('#pf-date').value = p ? p.date : '';
+  $('#pf-image-url').value = (p && p.image && !String(p.image).startsWith('data:')) ? p.image : '';
+  renderShotThumbs(p ? (p.screenshots || []) : []);
+  $('#mgmt-divider').textContent = p ? 'Editing: ' + p.name : 'Add / edit a project';
+  $('#pf-save').textContent = p ? 'Update Project' : 'Save Project';
+}
+
+let pendingShots = [];
+function renderShotThumbs(shots) {
+  pendingShots = shots.slice();
+  $('#pf-shots-thumbs').innerHTML = pendingShots.map((s, i) =>
+    '<div class="st"><img src="' + esc(s) + '" alt="thumb"><button type="button" data-shot-del="' + i + '" aria-label="Remove screenshot">✕</button></div>'
+  ).join('');
+}
+
+function initProjectForm() {
+  // Cover image upload
+  $('#pf-image-file').addEventListener('change', async (e) => {
+    const f = e.target.files[0];
+    if (!f) return;
+    try {
+      $('#pf-image-url').dataset.data = await compressImage(f, 1280, 0.85);
+      toast('Cover image ready — save to apply.');
+    } catch (err) { toast('Could not read that image.', true); }
+    e.target.value = '';
+  });
+  // Screenshot uploads
+  $('#pf-shots').addEventListener('change', async (e) => {
+    const files = [...e.target.files].slice(0, 6 - pendingShots.length);
+    for (const f of files) {
+      try { pendingShots.push(await compressImage(f, 1100, 0.78)); } catch (err) {}
+    }
+    renderShotThumbs(pendingShots);
+    e.target.value = '';
+  });
+  // Remove a pending screenshot
+  $('#pf-shots-thumbs').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-shot-del]');
+    if (!b) return;
+    pendingShots.splice(+b.dataset.shotDel, 1);
+    renderShotThumbs(pendingShots);
+  });
+
+  $('#pf-reset').addEventListener('click', () => fillForm(null));
+
+  $('#project-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const id = $('#pf-id').value;
+    const name = $('#pf-name').value.trim();
+    const category = $('#pf-category').value.trim();
+    const description = $('#pf-desc').value.trim();
+    if (!name || !category || !description) {
+      toast('Name, category and description are required.', true);
+      return;
+    }
+    const uploaded = $('#pf-image-url').dataset.data;
+    const imageUrl = uploaded || ($('#pf-image-url').value.trim() || '');
+    const data = {
+      name, category, description,
+      problem: $('#pf-problem').value.trim(),
+      solution: $('#pf-solution').value.trim(),
+      tech: $('#pf-tech').value.split(',').map(s => s.trim()).filter(Boolean),
+      features: $('#pf-features').value.split('\n').map(s => s.trim()).filter(Boolean),
+      github: $('#pf-github').value.trim(),
+      demo: $('#pf-demo').value.trim(),
+      video: $('#pf-video').value.trim(),
+      date: $('#pf-date').value,
+      image: imageUrl,
+      screenshots: pendingShots.slice()
+    };
+    if (id) { ProjectStore.update(id, data); toast('Project updated.'); }
+    else { ProjectStore.add(Object.assign({ createdAt: new Date().toISOString() }, data)); toast('Project added.'); }
+    delete $('#pf-image-url').dataset.data;
+    fillForm(null);
+    renderProjects();
+    renderMgmtList();
+  });
+}
+
+/* ============================================================
+   RESUME — PDF upload / preview / download / replace
+   ============================================================ */
+/* Resume bundled with the site — used until a custom one is uploaded */
+const DEFAULT_RESUME = {
+  name: 'Abrar_Resume_ATS_Format.pdf',
+  dataUrl: 'data:application/pdf;base64,JVBERi0xLjMKJeLjz9MKMSAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUKL1BhZ2VzIDIgMCBSCi9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9Db3VudCAxCi9LaWRzIFsgMyAwIFIgXQovVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0Fubm90cyBbIDQgMCBSIDUgMCBSIDYgMCBSIF0KL0NvbnRlbnRzIDcgMCBSCi9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdCi9QYXJlbnQgMiAwIFIKL1Jlc291cmNlcyA8PAovRm9udCA4IDAgUgovUHJvY1NldCBbIC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIC9QREYgL1RleHQgXQo+PgovUm90YXRlIDAKL1RyYW5zIDw8Cj4+Ci9UeXBlIC9QYWdlCi9Dcm9wQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0KPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSQovVHlwZSAvQWN0aW9uCi9VUkkgKGh0dHBzXDA3MlwwNTdcMDU3d3d3XDA1NmxpbmtlZGluXDA1NmNvbVwwNTdpblwwNTdhYnJhclwwNTVhXDA1NTI2OTY2MzMzMikKPj4KL0JvcmRlciBbIDAgMCAwIF0KL1JlY3QgWyAyNzIuMzE4MjgzIDc5NS44NzA5NTEgMzIyLjk1NzMxNyA4MTguNDc0ODM3IF0KL1N1YnR5cGUgL0xpbmsKL1R5cGUgL0Fubm90Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkKL1R5cGUgL0FjdGlvbgovVVJJIChtYWlsdG9cMDcyYWJyYXJyeDY1XDEwMGdtYWlsXDA1NmNvbSkKPj4KL0JvcmRlciBbIDAgMCAwIF0KL1JlY3QgWyAyMzYuMTUzNjAyIDc3My43OTU5OTYgMzE4LjA4ODE2OSA3ODMuNzc3ODcyIF0KL1N1YnR5cGUgL0xpbmsKL1R5cGUgL0Fubm90Cj4+CmVuZG9iago2IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkKL1R5cGUgL0FjdGlvbgovVVJJIChodHRwc1wwNzJcMDU3XDA1N3d3d1wwNTZsaW5rZWRpblwwNTZjb21cMDU3aW5cMDU3YWJyYXJcMDU1YVwwNTUyNjk2NjMzMzIpCj4+Ci9Cb3JkZXIgWyAwIDAgMCBdCi9SZWN0IFsgMzI0Ljg3NTg0NSA3NzMuNzk1OTk2IDQ1My40MDA4MTkgNzgzLjc3Nzg3MiBdCi9TdWJ0eXBlIC9MaW5rCi9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNyAwIG9iago8PAovTGVuZ3RoIDE2MDkyCj4+CnN0cmVhbQpxCjAuOTA0MTU1NDUgMC4wIDAuMCAwLjkwNDE1NTQ1IDI4LjUyNjk2MDIgMS4xNTAxMzQ1NyBjbQpxCnEKMSAwIDAgMSAwIDg2LjcgY20KMSAwIDAgMSAwIDAgY20KQlQKL0YxIDEyIFRmCjE0LjQgVEwKRVQKcQoxIDAgMCAxIDQwIDc5MC44ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDQgVG0KL0YyIDIxIFRmCjI1IFRMCjIyOS42MzQzIDAgVGQKKEFicmFyKSBUagpUKgotMjI5LjYzNDMgMCBUZApFVApRClEKcQoxIDAgMCAxIDQwIDc3OC44ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuOCBUbQovRjEgOS4yIFRmCjEyIFRMCjIzMy42MDI4IDAgVGQKKEFJIEVuZ2luZWVyKSBUagpUKgotMjMzLjYwMjggMCBUZApFVApRClEKcQoxIDAgMCAxIDQwIDc2Ni44ODk4IGNtCnEKQlQKMSAwIDAgMSAwIDIuOCBUbQo4NS4zNjMyIDAgVGQKMTIgVEwKL0YxIDkuMiBUZgowIDAgMCByZwooSW5kaWEgXDE3NCBcMDUzOTEgNjM3NDE1NDk5NCBcMTc0ICkgVGoKMC4xMjE1NjkgMC40MzUyOTQgMC42OTgwMzkgcmcKKGFicmFycng2NVwxMDBnbWFpbFwwNTZjb20pIFRqCjAgMCAwIHJnCiggXDE3NCApIFRqCjAuMTIxNTY5IDAuNDM1Mjk0IDAuNjk4MDM5IHJnCihsaW5rZWRpblwwNTZjb21cMDU3aW5cMDU3YWJyYXJcMDU1YVwwNTUyNjk2NjMzMzIpIFRqClQqCi04NS4zNjMyIDAgVGQKRVQKUQpRCnEKMSAwIDAgMSA0MCA3NDkuODg5OCBjbQpxCjAuMTIxNTY5IDAuNDM1Mjk0IDAuNjk4MDM5IHJnCkJUCjEgMCAwIDEgMCAyLjUgVG0KL0YyIDEwLjUgVGYKMTMgVEwKKFBST0ZFU1NJT05BTCBTVU1NQVJZKSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDc0Ny44ODk4IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuCjAgMCBtCjUxNS4yNzU2IDAgbApTClEKUQpxCjEgMCAwIDEgNDAgNjgzLjA4OTggY20KcQowIDAgMCByZwpCVAoxIDAgMCAxIDAgNTMuMiBUbQovRjEgOC42IFRmCjEwLjMgVEwKKFJlc3VsdHNcMDU1ZHJpdmVuIEFJIEVuZ2luZWVyIHdpdGggNCBpbnRlcm5zaGlwcyBhY3Jvc3MgQXJ0aWZpY2lhbCBJbnRlbGxpZ2VuY2VcMDU0IE1hY2hpbmUgTGVhcm5pbmdcMDU0IEdlbmVyYXRpdmUgQUlcMDU0IEFnZW50aWMgQUkgYW5kIERhdGEpIFRqClQqCihBbmFseXRpY3NcMDU2IERlbGl2ZXJlZCAzXDA1MyBBSVwwNTdNTCBzb2x1dGlvbnMgaW4gUHl0aG9uXDA1NCBhbmFseXplZCAxMFwwNTMgZGF0YXNldHNcMDU0IGFuZCBidWlsdCA1XDA1MyBpbnRlcmFjdGl2ZSBQb3dlciBCSSBkYXNoYm9hcmRzIGFuZCA4XDA1MyBkYXRhKSBUagpUKgoodmlzdWFsaXphdGlvbnMgdGhhdCBzdXJmYWNlZCBidXNpbmVzcyB0cmVuZHNcMDU2IFNraWxsZWQgaW4gTGFyZ2UgTGFuZ3VhZ2UgTW9kZWwgXDA1MExMTVwwNTEgYXBwbGljYXRpb25zXDA1NCBOTFBcMDU0IFJBR1wwNTQgTGFuZ0NoYWluXDA1NCBMYW5nR3JhcGhcMDU0KSBUagpUKgooVGVuc29yRmxvd1wwNTQgUHlUb3JjaFwwNTQgUHJvbXB0IEVuZ2luZWVyaW5nIGFuZCBBSSBBZ2VudHNcMDU0IHdpdGggc3Ryb25nIGV4cGVydGlzZSBpbiBkYXRhIHByZXByb2Nlc3NpbmdcMDU0IGZlYXR1cmUgZW5naW5lZXJpbmdcMDU0IG1vZGVsKSBUagpUKgooZGV2ZWxvcG1lbnRcMDU0IG1vZGVsIGV2YWx1YXRpb24gYW5kIHBlcmZvcm1hbmNlIG9wdGltaXphdGlvblwwNTYgQ29sbGFib3JhdGl2ZSBwcm9ibGVtIHNvbHZlciBidWlsZGluZyBBSVwwNTVwb3dlcmVkIGFwcGxpY2F0aW9ucyB0aGF0IHNvbHZlKSBUagpUKgoocmVhbFwwNTV3b3JsZCBwcm9ibGVtc1wwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNjY2LjA4OTggY20KcQowLjEyMTU2OSAwLjQzNTI5NCAwLjY5ODAzOSByZwpCVAoxIDAgMCAxIDAgMi41IFRtCi9GMiAxMC41IFRmCjEzIFRMCihTS0lMTFMpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNjY0LjA4OTggY20KcQoxIHcKMSBKCjAgMCAwIFJHCm4KMCAwIG0KNTE1LjI3NTYgMCBsClMKUQpRCnEKMSAwIDAgMSA0MCA2MzAuMTg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIyLjkgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA2MzAuMTg5OCBjbQpxCkJUCjEgMCAwIDEgMCAyMi4zIFRtCjEwLjMgVEwKL0YyIDguNiBUZgowIDAgMCByZwooQUkgXDA0NiBHZW5lcmF0aXZlIEFJXDA3MikgVGoKL0YxIDguNiBUZgooIEFydGlmaWNpYWwgSW50ZWxsaWdlbmNlIFwwNTBBSVwwNTFcMDU0IE1hY2hpbmUgTGVhcm5pbmcgXDA1ME1MXDA1MVwwNTQgRGVlcCBMZWFybmluZ1wwNTQgR2VuZXJhdGl2ZSBBSVwwNTQgQWdlbnRpYyBBSVwwNTQgQUkgQWdlbnRzXDA1NCBMYXJnZSkgVGoKVCoKKExhbmd1YWdlIE1vZGVscyBcMDUwTExNc1wwNTFcMDU0IE5hdHVyYWwgTGFuZ3VhZ2UgUHJvY2Vzc2luZyBcMDUwTkxQXDA1MVwwNTQgUHJvbXB0IEVuZ2luZWVyaW5nXDA1NCBSQUcgXDA1MFJldHJpZXZhbFwwNTVBdWdtZW50ZWQgR2VuZXJhdGlvblwwNTFcMDU0KSBUagpUKgooTGFuZ0NoYWluXDA1NCBMYW5nR3JhcGhcMDU0IE9wZW5BSSBBUElcMDU0IEFJIEF1dG9tYXRpb25cMDU0IE1vZGVsIERldmVsb3BtZW50XDA1NCBNb2RlbCBPcHRpbWl6YXRpb24pIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNjE5Ljg4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA2MTkuODg5OCBjbQpxCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihQcm9ncmFtbWluZ1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBQeXRob24pIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNjA5LjU4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA2MDkuNTg5OCBjbQpxCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihNTCBcMDQ2IERlZXAgTGVhcm5pbmcgRnJhbWV3b3Jrc1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBUZW5zb3JGbG93XDA1NCBQeVRvcmNoXDA1NCBTY2lraXRcMDU1bGVhcm5cMDU0IEh1Z2dpbmcgRmFjZSkgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA1OTkuMjg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDU5OS4yODk4IGNtCnEKQlQKMSAwIDAgMSAwIDEuNyBUbQoxMC4zIFRMCi9GMiA4LjYgVGYKMCAwIDAgcmcKKFdlYlwwNTQgQVBJcyBcMDQ2IERlcGxveW1lbnRcMDcyKSBUagovRjEgOC42IFRmCiggRmFzdEFQSVwwNTQgU3RyZWFtbGl0XDA1NCBHaXRIdWIpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNTg4Ljk4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA1ODguOTg5OCBjbQpxCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihQeXRob24gTGlicmFyaWVzXDA3MikgVGoKL0YxIDguNiBUZgooIFBhbmRhc1wwNTQgTnVtUHlcMDU0IE1hdHBsb3RsaWJcMDU0IFNlYWJvcm4pIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNTY4LjM4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMi42IFRtCjw5NT4gVGoKVCoKRVQKUQpxCjEgMCAwIDEgNTIgNTY4LjM4OTggY20KcQpCVAoxIDAgMCAxIDAgMTIgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihEYXRhIEFuYWx5dGljc1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBEYXRhIEFuYWx5c2lzXDA1NCBEYXRhIENsZWFuaW5nXDA1NCBEYXRhIFdyYW5nbGluZ1wwNTQgRGF0YSBQcmVwcm9jZXNzaW5nXDA1NCBEYXRhIFRyYW5zZm9ybWF0aW9uXDA1NCBEYXRhIFZhbGlkYXRpb25cMDU0KSBUagpUKgooRXhwbG9yYXRvcnkgRGF0YSBBbmFseXNpcyBcMDUwRURBXDA1MVwwNTQgU3RhdGlzdGljYWwgQW5hbHlzaXNcMDU0IEZlYXR1cmUgRW5naW5lZXJpbmdcMDU0IE1vZGVsIEV2YWx1YXRpb25cMDU0IFJlcG9ydGluZykgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA1NDcuNzg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyLjYgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA1NDcuNzg5OCBjbQpxCkJUCjEgMCAwIDEgMCAxMiBUbQoxMC4zIFRMCi9GMiA4LjYgVGYKMCAwIDAgcmcKKERhdGEgVmlzdWFsaXphdGlvbiBcMDQ2IEJJXDA3MikgVGoKL0YxIDguNiBUZgooIFBvd2VyIEJJXDA1NCBQb3dlciBRdWVyeVwwNTQgQnVzaW5lc3MgSW50ZWxsaWdlbmNlXDA1NCBNaWNyb3NvZnQgRXhjZWxcMDU0IERhc2hib2FyZCBEZXZlbG9wbWVudFwwNTQgSW50ZXJhY3RpdmUpIFRqClQqCihEYXNoYm9hcmRzXDA1NCBEYXRhIFZpc3VhbGl6YXRpb24pIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNTM3LjQ4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA1MzcuNDg5OCBjbQpxCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihUb29sc1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBKdXB5dGVyIE5vdGVib29rXDA1NCBHb29nbGUgQ29sYWJcMDU0IFZTIENvZGVcMDU0IEdpdFwwNTQgR2l0SHViIFwwNTBWZXJzaW9uIENvbnRyb2xcMDUxXDA1NCBGaWdtYSkgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA1MjcuMTg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDUyNy4xODk4IGNtCnEKQlQKMSAwIDAgMSAwIDEuNyBUbQoxMC4zIFRMCi9GMiA4LjYgVGYKMCAwIDAgcmcKKExhbmd1YWdlc1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBFbmdsaXNoXDA1NCBUYW1pbFwwNTQgSGluZGlcMDU0IFVyZHUpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNTA2LjU4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMi42IFRtCjw5NT4gVGoKVCoKRVQKUQpxCjEgMCAwIDEgNTIgNTA2LjU4OTggY20KcQpCVAoxIDAgMCAxIDAgMTIgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihTb2Z0IFNraWxsc1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBQcm9ibGVtIFNvbHZpbmdcMDU0IEFuYWx5dGljYWwgVGhpbmtpbmdcMDU0IFRlYW0gQ29sbGFib3JhdGlvblwwNTQgQ29tbXVuaWNhdGlvblwwNTQgVGVjaG5pY2FsIERvY3VtZW50YXRpb25cMDU0IFByZXNlbnRhdGlvblwwNTQpIFRqClQqCihQcm9qZWN0IERldmVsb3BtZW50KSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDQ4OS41ODk4IGNtCnEKMC4xMjE1NjkgMC40MzUyOTQgMC42OTgwMzkgcmcKQlQKMSAwIDAgMSAwIDIuNSBUbQovRjIgMTAuNSBUZgoxMyBUTAooV09SSyBFWFBFUklFTkNFKSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDQ4Ny41ODk4IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuCjAgMCBtCjUxNS4yNzU2IDAgbApTClEKUQpxCjEgMCAwIDEgNDAgNDczLjU4OTggY20KcQowIDAgMCByZwpCVAoxIDAgMCAxIDAgMiBUbQovRjIgOSBUZgoxMSBUTAooQUkgRW5naW5lZXIgSW50ZXJuIFwxNzQgTUlOQUggVEVDSCBcMTc0IFNlcCAyMDI2IFwyMjYgTm92IDIwMjYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNDYzLjI4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA0NjMuMjg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxLjcgVG0KL0YxIDguNiBUZgoxMC4zIFRMCihEZXZlbG9wZWQgYW5kIGltcGxlbWVudGVkIEFJXDA1NXBvd2VyZWQgc29sdXRpb25zIHVzaW5nIFB5dGhvbiBhbmQgTWFjaGluZSBMZWFybmluZyB0ZWNobmlxdWVzXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA0NDIuNjg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyLjYgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA0NDIuNjg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMiBUbQovRjEgOC42IFRmCjEwLjMgVEwKLTAuMDAzNzc0IFR3CihCdWlsdCBhbmQgaW50ZWdyYXRlZCBBSSBmdW5jdGlvbmFsaXRpZXMgaW50byByZWFsXDA1NXdvcmxkIHNvZnR3YXJlIGFwcGxpY2F0aW9uc1wwNzMgd29ya2VkIG9uIEFJXDA1NWJhc2VkIGF1dG9tYXRpb24gYW5kIGludGVsbGlnZW50IGFwcGxpY2F0aW9uKSBUagpUKgowIFR3CihkZXZlbG9wbWVudFwwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgNDMyLjM4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiA0MzIuMzg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxLjcgVG0KL0YxIDguNiBUZgoxMC4zIFRMCihDb2xsYWJvcmF0ZWQgd2l0aCB0aGUgZGV2ZWxvcG1lbnQgdGVhbSB0byBpbXByb3ZlIGFwcGxpY2F0aW9uIHBlcmZvcm1hbmNlXDA3MyBjb250cmlidXRlZCB0byB0ZXN0aW5nIGFuZCBkZXBsb3ltZW50XDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA0MTkuMzg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyIFRtCi9GMiA5IFRmCjExIFRMCihBSSBFbmdpbmVlciBJbnRlcm4gXDE3NCBPUlZJT05BUlwwNTQgQmVuZ2FsdXJ1IFwxNzQgSnVuIDIwMjYgXDIyNiBBdWcgMjAyNikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA0MDkuMDg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDQwOS4wODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEuNyBUbQovRjEgOC42IFRmCjEwLjMgVEwKKERldmVsb3BlZCBhbmQgaW1wbGVtZW50ZWQgM1wwNTMgQUkgYW5kIE1hY2hpbmUgTGVhcm5pbmcgc29sdXRpb25zIHVzaW5nIFB5dGhvblwwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMzk4Ljc4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAzOTguNzg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxLjcgVG0KL0YxIDguNiBUZgoxMC4zIFRMCihQZXJmb3JtZWQgZGF0YSBwcmVwcm9jZXNzaW5nXDA1NCBmZWF0dXJlIGVuZ2luZWVyaW5nIGFuZCBtb2RlbCBldmFsdWF0aW9uXDA3MyBhbmFseXplZCBkYXRhc2V0cyB1c2luZyBQYW5kYXNcMDU0IE51bVB5IGFuZCBFeGNlbFwwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMzc4LjE4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMi42IFRtCjw5NT4gVGoKVCoKRVQKUQpxCjEgMCAwIDEgNTIgMzc4LjE4OTggY20KcQowIDAgMCByZwpCVAoxIDAgMCAxIDAgMTIgVG0KL0YxIDguNiBUZgoxMC4zIFRMCihDb2xsYWJvcmF0ZWQgd2l0aCBhIDRcMDU1bWVtYmVyIHRlYW0gdG8gb3B0aW1pemUgbW9kZWwgcGVyZm9ybWFuY2VcMDczIGRvY3VtZW50ZWQgcHJvamVjdHMgYW5kIHByZXNlbnRlZCB0ZWNobmljYWwgc29sdXRpb25zIGluKSBUagpUKgoobWVudG9yIHJldmlld3NcMDU2KSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDM2NS4xODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIgVG0KL0YyIDkgVGYKMTEgVEwKKERhdGEgQW5hbHlzdCBJbnRlcm4gXDE3NCBPUlZJT05BUlwwNTQgQmVuZ2FsdXJ1IFwxNzQgSmFuIDIwMjYgXDIyNiBBcHIgMjAyNikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAzNTQuODg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDM1NC44ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEuNyBUbQovRjEgOC42IFRmCjEwLjMgVEwKKENvbGxlY3RlZFwwNTQgY2xlYW5lZCBhbmQgYW5hbHl6ZWQgZGF0YSBmcm9tIDEwXDA1MyBkYXRhc2V0cyB1c2luZyBQeXRob24gYW5kIEV4Y2VsXDA1NCBpbXByb3ZpbmcgZGF0YSBxdWFsaXR5XDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAzNDQuNTg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDM0NC41ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEuNyBUbQovRjEgOC42IFRmCjEwLjMgVEwKKENyZWF0ZWQgNVwwNTMgaW50ZXJhY3RpdmUgZGFzaGJvYXJkcyBhbmQgcmVwb3J0cyB1c2luZyBQb3dlciBCSSBhbmQgZGV2ZWxvcGVkIDhcMDUzIGRhdGEgdmlzdWFsaXphdGlvbnMgdG8gaWRlbnRpZnkgYnVzaW5lc3MgdHJlbmRzXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAzMzEuNTg5OCBjbQpxCkJUCjEgMCAwIDEgMCAyIFRtCjExIFRMCi9GMiA5IFRmCjAgMCAwIHJnCihBSSBcMDQ2IE1MIEludGVybiBcMTc0IE1lcmlkYSBUZWNoIE1pbmRzXDA1NCBCZW5nYWx1cnUgXDE3NCBKdW4gMjAyNSBcMjI2IEp1bCAyMDI1KSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDMxMC45ODk4IGNtCkJUCi9GMSA4IFRmCjkuNiBUTApFVAowIDAgMCByZwpCVAoxIDAgMCAxIDAgMTIuNiBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDMxMC45ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyIFRtCi9GMSA4LjYgVGYKMTAuMyBUTAooQXNzaXN0ZWQgaW4gZGV2ZWxvcGluZyBNYWNoaW5lIExlYXJuaW5nIG1vZGVscyB1c2luZyBQeXRob25cMDczIHBlcmZvcm1lZCBkYXRhIHByZXByb2Nlc3NpbmdcMDU0IHZpc3VhbGl6YXRpb24gYW5kIGV4cGxvcmF0b3J5IGRhdGEpIFRqClQqCihhbmFseXNpcyBvbiByZWFsXDA1NXdvcmxkIGRhdGFzZXRzXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAzMDAuNjg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDMwMC42ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEuNyBUbQovRjEgOC42IFRmCjEwLjMgVEwKKENvbGxhYm9yYXRlZCB3aXRoIHRlYW0gbWVtYmVycyB0byB0ZXN0IGFuZCBvcHRpbWl6ZSBtYWNoaW5lIGxlYXJuaW5nIG1vZGVsc1wwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMjgzLjY4OTggY20KcQowLjEyMTU2OSAwLjQzNTI5NCAwLjY5ODAzOSByZwpCVAoxIDAgMCAxIDAgMi41IFRtCi9GMiAxMC41IFRmCjEzIFRMCihQUk9KRUNUUykgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAyODEuNjg5OCBjbQpxCjEgdwoxIEoKMCAwIDAgUkcKbgowIDAgbQo1MTUuMjc1NiAwIGwKUwpRClEKcQoxIDAgMCAxIDQwIDI2Ny42ODk4IGNtCnEKQlQKMSAwIDAgMSAwIDIgVG0KMTEgVEwKL0YyIDkgVGYKMCAwIDAgcmcKKEFJXDA1NUJhc2VkIENvdXJzZSBSZWNvbW1lbmRhdGlvbiBcMDQ2IFByZWRpY3Rpb24gU3lzdGVtKSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDI0Ny4wODk4IGNtCkJUCi9GMSA4IFRmCjkuNiBUTApFVAowIDAgMCByZwpCVAoxIDAgMCAxIDAgMTIuNiBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDI0Ny4wODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyIFRtCi9GMSA4LjYgVGYKMTAuMyBUTAooRGV2ZWxvcGVkIGFuIEFJXDA1NXBvd2VyZWQgd2ViIGFwcGxpY2F0aW9uIHRvIHJlY29tbWVuZCBzdWl0YWJsZSBjb3Vyc2VzIGJhc2VkIG9uIHN0dWRlbnRzXDA0NyBhY2FkZW1pYyBwZXJmb3JtYW5jZSBhbmQgcGVyc29uYWwpIFRqClQqCihkZXRhaWxzXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAyMjYuNDg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyLjYgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAyMjYuNDg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMiBUbQovRjEgOC42IFRmCjEwLjMgVEwKKERlc2lnbmVkIGFuIGludGVsbGlnZW50IHJlY29tbWVuZGF0aW9uIHdvcmtmbG93IHVzaW5nIGhpc3RvcmljYWwgYWNhZGVtaWMgZGF0YXNldHNcMDczIGltcGxlbWVudGVkIGEgdHJhaW5lZCBNYWNoaW5lIExlYXJuaW5nKSBUagpUKgoobW9kZWwgXDA1MFNjaWtpdFwwNTVsZWFyblwwNTEgdG8gcHJlZGljdCBjb3Vyc2UgZWxpZ2liaWxpdHkgZnJvbSBzdHVkZW50IG1hcmtzXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAyMDUuODg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyLjYgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAyMDUuODg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMiBUbQovRjEgOC42IFRmCjEwLjMgVEwKKEludGVncmF0ZWQgYmFja2VuZCBwcmVkaWN0aW9uIGxvZ2ljIHRvIGFuYWx5emUgc3R1ZGVudCBkYXRhIGFuZCBnZW5lcmF0ZSBwZXJzb25hbGl6ZWQgY291cnNlIHJlY29tbWVuZGF0aW9uc1wwNzMgdXNlZCBBSVwwNTVhc3Npc3RlZCkgVGoKVCoKKGRldmVsb3BtZW50IHRvb2xzIHRvIGJ1aWxkIHRoZSBhcHBsaWNhdGlvblwwNDdzIGludGVyZmFjZSBhbmQgZnVuY3Rpb25hbGl0eVwwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMTk1LjU4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAxOTUuNTg5OCBjbQpxCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihUZWNobm9sb2dpZXNcMDcyKSBUagovRjEgOC42IFRmCiggUHl0aG9uXDA1NCBNYWNoaW5lIExlYXJuaW5nXDA1NCBQYW5kYXNcMDU0IE51bVB5XDA1NCBTY2lraXRcMDU1bGVhcm5cMDU0IEFJXDA1NUFzc2lzdGVkIERldmVsb3BtZW50IFRvb2xzKSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDE4Mi41ODk4IGNtCnEKQlQKMSAwIDAgMSAwIDIgVG0KMTEgVEwKL0YyIDkgVGYKMCAwIDAgcmcKKENvbXBhbnkgRGF0YSBBbmFseXNpcyBcMDQ2IEJ1c2luZXNzIEludGVsbGlnZW5jZSBEYXNoYm9hcmQpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMTcyLjI4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAxNzIuMjg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxLjcgVG0KL0YxIDguNiBUZgoxMC4zIFRMCihDb2xsZWN0ZWQgYW5kIGFuYWx5emVkIGhpc3RvcmljYWwgY29tcGFueSBkYXRhc2V0cyB0byBpZGVudGlmeSBidXNpbmVzcyB0cmVuZHNcMDU0IHBhdHRlcm5zIGFuZCBwZXJmb3JtYW5jZSBpbnNpZ2h0c1wwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMTYxLjk4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAyLjMgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAxNjEuOTg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxLjcgVG0KL0YxIDguNiBUZgoxMC4zIFRMCihQZXJmb3JtZWQgZW5kXDA1NXRvXDA1NWVuZCBkYXRhIGNsZWFuaW5nXDA1NCBwcmVwcm9jZXNzaW5nXDA1NCB0cmFuc2Zvcm1hdGlvbiBhbmQgdmFsaWRhdGlvbiB0byBlbnN1cmUgZGF0YSBhY2N1cmFjeSBhbmQgY29uc2lzdGVuY3lcMDU2KSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDE1MS42ODk4IGNtCkJUCi9GMSA4IFRmCjkuNiBUTApFVAowIDAgMCByZwpCVAoxIDAgMCAxIDAgMi4zIFRtCjw5NT4gVGoKVCoKRVQKUQpxCjEgMCAwIDEgNTIgMTUxLjY4OTggY20KcQowIDAgMCByZwpCVAoxIDAgMCAxIDAgMS43IFRtCi9GMSA4LjYgVGYKMTAuMyBUTAooVXNlZCBQb3dlciBRdWVyeSBmb3IgZGF0YSBleHRyYWN0aW9uXDA1NCBjbGVhbmluZyBhbmQgdHJhbnNmb3JtYXRpb24gdG8gZ2VuZXJhdGUgbWVhbmluZ2Z1bCBidXNpbmVzcyBLUElzXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAxMzEuMDg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEyLjYgVG0KPDk1PiBUagpUKgpFVApRCnEKMSAwIDAgMSA1MiAxMzEuMDg5OCBjbQpxCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMiBUbQovRjEgOC42IFRmCjEwLjMgVEwKKERldmVsb3BlZCBpbnRlcmFjdGl2ZSBQb3dlciBCSSBkYXNoYm9hcmRzIHdpdGggZHluYW1pYyB2aXN1YWxpemF0aW9uc1wwNTQgY2hhcnRzXDA1NCBmaWx0ZXJzIGFuZCBzbGljZXJzXDA3MyB1c2VkIE1pY3Jvc29mdCBFeGNlbCBmb3IgYW5hbHlzaXNcMDU0KSBUagpUKgoocmVwb3J0aW5nIGFuZCB2YWxpZGF0aW9uXDA1NikgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCAxMjAuNzg5OCBjbQpCVAovRjEgOCBUZgo5LjYgVEwKRVQKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDIuMyBUbQo8OTU+IFRqClQqCkVUClEKcQoxIDAgMCAxIDUyIDEyMC43ODk4IGNtCnEKMCAwIDAgcmcKQlQKMSAwIDAgMSAwIDEuNyBUbQovRjEgOC42IFRmCjEwLjMgVEwKKFRyYW5zZm9ybWVkIHJhdyBidXNpbmVzcyBkYXRhIGludG8gYWN0aW9uYWJsZSBpbnNpZ2h0cyB0byBzdXBwb3J0IGRhdGFcMDU1ZHJpdmVuIGRlY2lzaW9uXDA1NW1ha2luZ1wwNTYpIFRqClQqCkVUClEKUQpxCjEgMCAwIDEgNDAgMTAwLjE4OTggY20KQlQKL0YxIDggVGYKOS42IFRMCkVUCjAgMCAwIHJnCkJUCjEgMCAwIDEgMCAxMi42IFRtCjw5NT4gVGoKVCoKRVQKUQpxCjEgMCAwIDEgNTIgMTAwLjE4OTggY20KcQpCVAoxIDAgMCAxIDAgMTIgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihUb29scyBcMDQ2IFRlY2hub2xvZ2llc1wwNzIpIFRqCi9GMSA4LjYgVGYKKCBQb3dlciBCSVwwNTQgUG93ZXIgUXVlcnlcMDU0IE1pY3Jvc29mdCBFeGNlbFwwNTQgRGF0YSBDbGVhbmluZ1wwNTQgRGF0YSBUcmFuc2Zvcm1hdGlvblwwNTQgRGF0YSBWaXN1YWxpemF0aW9uXDA1NCBCdXNpbmVzcykgVGoKVCoKKEludGVsbGlnZW5jZSkgVGoKVCoKRVQKUQpRClEKcQoxIDAgMCAxIDQwIDgzLjE4OTc2IGNtCnEKMC4xMjE1NjkgMC40MzUyOTQgMC42OTgwMzkgcmcKQlQKMSAwIDAgMSAwIDIuNSBUbQovRjIgMTAuNSBUZgoxMyBUTAooRURVQ0FUSU9OKSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDgxLjE4OTc2IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuCjAgMCBtCjUxNS4yNzU2IDAgbApTClEKUQpxCjEgMCAwIDEgNDAgNjcuODg5NzYgY20KcQowIDAgMCBSRwpuCjIwMi45NzcyIDAuNjI1IG0KMjc0LjE4NTIgMC42MjUgbApTCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjIgOC42IFRmCjAgMCAwIHJnCihCXDA1NlRlY2ggXDIyNiBBcnRpZmljaWFsIEludGVsbGlnZW5jZSBhbmQgRGF0YSBTY2llbmNlKSBUagovRjEgOC42IFRmCiggXDE3NCApIFRqCihDdXJyZW50bHkgUHVyc3VpbmcpIFRqCiggXDE3NCAyMDIzIFwyMjYgRXhwZWN0ZWQgMjAyNykgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA1Ny41ODk3NiBjbQpxCkJUCjEgMCAwIDEgMCAxLjcgVG0KMTAuMyBUTAovRjEgOC42IFRmCjAgMCAwIHJnCihDXDA1NiBBYmR1bCBIYWtlZW0gQ29sbGVnZSBvZiBFbmdpbmVlcmluZyBcMDQ2IFRlY2hub2xvZ3lcMDU0IEFubmEgVW5pdmVyc2l0eSkgVGoKVCoKRVQKUQpRCnEKMSAwIDAgMSA0MCA0MC41ODk3NiBjbQpxCjAuMTIxNTY5IDAuNDM1Mjk0IDAuNjk4MDM5IHJnCkJUCjEgMCAwIDEgMCAyLjUgVG0KL0YyIDEwLjUgVGYKMTMgVEwKKENFUlRJRklDQVRJT05TKSBUagpUKgpFVApRClEKcQoxIDAgMCAxIDQwIDM4LjU4OTc2IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuCjAgMCBtCjUxNS4yNzU2IDAgbApTClEKUQpxCjEgMCAwIDEgNDAgMjUuMjg5NzYgY20KcQowIDAgMCByZwpCVAoxIDAgMCAxIDAgMS43IFRtCi9GMSA4LjYgVGYKMTAuMyBUTAooQ291cnNlIENvbXBsZXRpb24gQ2VydGlmaWNhdGVzXDA3MiBQeXRob24gXDE3NCBEYXRhIEFuYWx5c2lzIFwxNzQgUG93ZXIgQkkgXDE3NCBVWCkgVGoKVCoKRVQKUQpRClEKcQowLjAgMC4wIDU5NS4yNzU2IDkyOC41ODk4IHJlClcKbgoxIDAgMCAxIDAgMCBjbQpCVAovRjEtMCAxMiBUZgoxNC40IFRMCkVUCkJUCi9GMi0wIDkgVGYKMTAuOCBUTApFVApCVAoxIDAgMCAxIDQwIDE3NS42ODk4IFRtCihVSVwwNTdVWCBEZXNpZ24gXDIyNiBXZWIgXDA0NiBNb2JpbGUgQXBwbGljYXRpb24gSW50ZXJmYWNlcykgVGoKVCoKRVQKQlQKL0YxLTAgOCBUZgo5LjYgVEwKRVQKQlQKMSAwIDAgMSA0MCAxNjUuMjg5OCBUbQo8OTU+IFRqClQqCkVUCkJUCi9GMS0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDUyIDE2NS4yODk4IFRtCihEZXNpZ25lZCBtb2Rlcm4gYW5kIHVzZXJcMDU1ZnJpZW5kbHkgd2ViIGFuZCBtb2JpbGUgYXBwbGljYXRpb24gaW50ZXJmYWNlcyB1c2luZyBGaWdtYVwwNTYpIFRqClQqCkVUCkJUCi9GMS0wIDggVGYKOS42IFRMCkVUCkJUCjEgMCAwIDEgNDAgMTU0Ljk4OTggVG0KPDk1PiBUagpUKgpFVApCVAovRjEtMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA1MiAxNTQuOTg5OCBUbQooQ3JlYXRlZCBVSVwwNTdVWCBkZXNpZ24gY29uY2VwdHMgaW5zcGlyZWQgYnkgcG9wdWxhciBwbGF0Zm9ybXMgc3VjaCBhcyBMaW5rZWRJblwwNTQgV2hhdHNBcHBcMDU0IGFuZCBOZXRmbGl4XDA1NikgVGoKVCoKRVQKQlQKL0YxLTAgOCBUZgo5LjYgVEwKRVQKQlQKMSAwIDAgMSA0MCAxNDQuNjg5OCBUbQo8OTU+IFRqClQqCkVUCkJUCi9GMS0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDUyIDE0NC42ODk4IFRtCihEZXZlbG9wZWQgd2lyZWZyYW1lc1wwNTQgaGlnaFwwNTVmaWRlbGl0eSBVSSBzY3JlZW5zXDA1NCBhbmQgaW50ZXJhY3RpdmUgcHJvdG90eXBlc1wwNTYpIFRqClQqCkVUCkJUCi9GMS0wIDggVGYKOS42IFRMCkVUCkJUCjEgMCAwIDEgNDAgMTM0LjM4OTggVG0KPDk1PiBUagpUKgpFVApCVAovRjEtMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA1MiAxMzQuMzg5OCBUbQooRm9jdXNlZCBvbiB1c2VyIGV4cGVyaWVuY2VcMDU0IHZpc3VhbCBjb25zaXN0ZW5jeVwwNTQgbmF2aWdhdGlvbiBmbG93XDA1NCBhbmQgcmVzcG9uc2l2ZSBkZXNpZ24gY29uY2VwdHNcMDU2KSBUagpUKgpFVApCVAovRjEtMCA4IFRmCjkuNiBUTApFVApCVAoxIDAgMCAxIDQwIDEyNC4wODk4IFRtCjw5NT4gVGoKVCoKRVQKQlQKL0YxLTAgOC42IFRmCjEwLjMyIFRMCkVUCkJUCjEgMCAwIDEgNTIgMTI0LjA4OTggVG0KKEFwcGxpZWQgVUlcMDU3VVggcHJpbmNpcGxlcyB0byBjcmVhdGUgaW50dWl0aXZlIGFuZCB2aXN1YWxseSBhcHBlYWxpbmcgZGlnaXRhbCBleHBlcmllbmNlc1wwNTYpIFRqClQqCkVUCkJUCi9GMS0wIDggVGYKOS42IFRMCkVUCkJUCjEgMCAwIDEgNDAgMTEzLjc4OTggVG0KPDk1PiBUagpUKgpFVApCVAovRjItMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA1MiAxMTMuNzg5OCBUbQooVG9vbFwwNzIpIFRqClQqCkVUCkJUCi9GMS0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDczLjAxODQgMTEzLjc4OTggVG0KKCBGaWdtYSkgVGoKVCoKRVQKQlQKL0YxLTAgOCBUZgo5LjYgVEwKRVQKQlQKMSAwIDAgMSA0MCAxMDMuNDg5OCBUbQo8OTU+IFRqClQqCkVUCkJUCi9GMi0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDUyIDEwMy40ODk4IFRtCihEb21haW5cMDcyKSBUagpUKgpFVApCVAovRjEtMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA4Ni40IDEwMy40ODk4IFRtCiggVUlcMDU3VVggRGVzaWduXDA1NCBXaXJlZnJhbWluZ1wwNTQgUHJvdG90eXBpbmdcMDU0IFVzZXIgSW50ZXJmYWNlIERlc2lnblwwNTYpIFRqClQqCkVUClEKUQoKZW5kc3RyZWFtCmVuZG9iago4IDAgb2JqCjw8Ci9GMSA5IDAgUgovRjEtMCAxMiAwIFIKL0YyIDEwIDAgUgovRjItMCAxMyAwIFIKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EKL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL05hbWUgL0YxCi9TdWJ0eXBlIC9UeXBlMQovVHlwZSAvRm9udAo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZAovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovTmFtZSAvRjIKL1N1YnR5cGUgL1R5cGUxCi9UeXBlIC9Gb250Cj4+CmVuZG9iagoxMSAwIG9iago8PAovQXV0aG9yIChBYnJhcikKL0NyZWF0aW9uRGF0ZSAoRFwwNzIyMDI2MTIxMTA5MjM0MlwwNTMwMFwwNDcwMFwwNDcpCi9DcmVhdG9yIChcMDUwdW5zcGVjaWZpZWRcMDUxKQovS2V5d29yZHMgKCkKL01vZERhdGUgKERcMDcyMjAyNjEyMTEwOTIzNDJcMDUzMDBcMDQ3MDBcMDQ3KQovUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSBcMDU1IFwwNTBvcGVuc291cmNlXDA1MSkKL1N1YmplY3QgKFwwNTB1bnNwZWNpZmllZFwwNTEpCi9UaXRsZSAoQWJyYXIgXDA1NSBBSSBFbmdpbmVlciBSZXN1bWUpCi9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EKL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL05hbWUgL0YxCi9TdWJ0eXBlIC9UeXBlMQovVHlwZSAvRm9udAo+PgplbmRvYmoKMTMgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZAovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovTmFtZSAvRjIKL1N1YnR5cGUgL1R5cGUxCi9UeXBlIC9Gb250Cj4+CmVuZG9iagoxNCAwIG9iago8PAovTGVuZ3RoIDEzNTc3Cj4+CnN0cmVhbQpxCnEKMSAwIDAgMSAwIDg2LjcwMCBjbQoxIDAgMCAxIDAgMCBjbSAgQlQgL0YxIDEyIFRmIDE0LjQgVEwgRVQKcQoxIDAgMCAxIDQwIDc5MC44ODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDQgVG0gL0YyIDIxIFRmIDI1IFRMIDIyOS42MzQzIDAgVGQgKEFicmFyKSBUaiBUKiAtMjI5LjYzNDMgMCBUZCBFVApRClEKcQoxIDAgMCAxIDQwIDc3OC44ODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuOCBUbSAvRjEgOS4yIFRmIDEyIFRMIDIzMy42MDI4IDAgVGQgKEFJIEVuZ2luZWVyKSBUaiBUKiAtMjMzLjYwMjggMCBUZCBFVApRClEKcQoxIDAgMCAxIDQwIDc2Ni44ODk4IGNtCnEKQlQgMSAwIDAgMSAwIDIuOCBUbSA4NS4zNjMyIDAgVGQgMTIgVEwgL0YxIDkuMiBUZiAwIDAgMCByZyAoSW5kaWEgfCArOTEgNjM3NDE1NDk5NCB8ICkgVGogLjEyMTU2OSAuNDM1Mjk0IC42OTgwMzkgcmcgKGFicmFycng2NUBnbWFpbC5jb20pIFRqIDAgMCAwIHJnICggfCApIFRqIC4xMjE1NjkgLjQzNTI5NCAuNjk4MDM5IHJnIChsaW5rZWRpbi5jb20vaW4vYWJyYXItYS0yNjk2NjMzMzIpIFRqIFQqIC04NS4zNjMyIDAgVGQgRVQKUQpRCnEKMSAwIDAgMSA0MCA3NDkuODg5OCBjbQpxCi4xMjE1NjkgLjQzNTI5NCAuNjk4MDM5IHJnCkJUIDEgMCAwIDEgMCAyLjUgVG0gL0YyIDEwLjUgVGYgMTMgVEwgKFBST0ZFU1NJT05BTCBTVU1NQVJZKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDc0Ny44ODk4IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuIDAgMCBtIDUxNS4yNzU2IDAgbCBTClEKUQpxCjEgMCAwIDEgNDAgNjgzLjA4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgNTMuMiBUbSAvRjEgOC42IFRmIDEwLjMgVEwgKFJlc3VsdHMtZHJpdmVuIEFJIEVuZ2luZWVyIHdpdGggNCBpbnRlcm5zaGlwcyBhY3Jvc3MgQXJ0aWZpY2lhbCBJbnRlbGxpZ2VuY2UsIE1hY2hpbmUgTGVhcm5pbmcsIEdlbmVyYXRpdmUgQUksIEFnZW50aWMgQUkgYW5kIERhdGEpIFRqIFQqIChBbmFseXRpY3MuIERlbGl2ZXJlZCAzKyBBSS9NTCBzb2x1dGlvbnMgaW4gUHl0aG9uLCBhbmFseXplZCAxMCsgZGF0YXNldHMsIGFuZCBidWlsdCA1KyBpbnRlcmFjdGl2ZSBQb3dlciBCSSBkYXNoYm9hcmRzIGFuZCA4KyBkYXRhKSBUaiBUKiAodmlzdWFsaXphdGlvbnMgdGhhdCBzdXJmYWNlZCBidXNpbmVzcyB0cmVuZHMuIFNraWxsZWQgaW4gTGFyZ2UgTGFuZ3VhZ2UgTW9kZWwgXChMTE1cKSBhcHBsaWNhdGlvbnMsIE5MUCwgUkFHLCBMYW5nQ2hhaW4sIExhbmdHcmFwaCwpIFRqIFQqIChUZW5zb3JGbG93LCBQeVRvcmNoLCBQcm9tcHQgRW5naW5lZXJpbmcgYW5kIEFJIEFnZW50cywgd2l0aCBzdHJvbmcgZXhwZXJ0aXNlIGluIGRhdGEgcHJlcHJvY2Vzc2luZywgZmVhdHVyZSBlbmdpbmVlcmluZywgbW9kZWwpIFRqIFQqIChkZXZlbG9wbWVudCwgbW9kZWwgZXZhbHVhdGlvbiBhbmQgcGVyZm9ybWFuY2Ugb3B0aW1pemF0aW9uLiBDb2xsYWJvcmF0aXZlIHByb2JsZW0gc29sdmVyIGJ1aWxkaW5nIEFJLXBvd2VyZWQgYXBwbGljYXRpb25zIHRoYXQgc29sdmUpIFRqIFQqIChyZWFsLXdvcmxkIHByb2JsZW1zLikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA2NjYuMDg5OCBjbQpxCi4xMjE1NjkgLjQzNTI5NCAuNjk4MDM5IHJnCkJUIDEgMCAwIDEgMCAyLjUgVG0gL0YyIDEwLjUgVGYgMTMgVEwgKFNLSUxMUykgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA2NjQuMDg5OCBjbQpxCjEgdwoxIEoKMCAwIDAgUkcKbiAwIDAgbSA1MTUuMjc1NiAwIGwgUwpRClEKcQoxIDAgMCAxIDQwIDYzMC4xODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMjIuOSBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNjMwLjE4OTggY20KcQpCVCAxIDAgMCAxIDAgMjIuMyBUbSAxMC4zIFRMIC9GMiA4LjYgVGYgMCAwIDAgcmcgKEFJICYgR2VuZXJhdGl2ZSBBSTopIFRqIC9GMSA4LjYgVGYgKCBBcnRpZmljaWFsIEludGVsbGlnZW5jZSBcKEFJXCksIE1hY2hpbmUgTGVhcm5pbmcgXChNTFwpLCBEZWVwIExlYXJuaW5nLCBHZW5lcmF0aXZlIEFJLCBBZ2VudGljIEFJLCBBSSBBZ2VudHMsIExhcmdlKSBUaiBUKiAoTGFuZ3VhZ2UgTW9kZWxzIFwoTExNc1wpLCBOYXR1cmFsIExhbmd1YWdlIFByb2Nlc3NpbmcgXChOTFBcKSwgUHJvbXB0IEVuZ2luZWVyaW5nLCBSQUcgXChSZXRyaWV2YWwtQXVnbWVudGVkIEdlbmVyYXRpb25cKSwpIFRqIFQqIChMYW5nQ2hhaW4sIExhbmdHcmFwaCwgT3BlbkFJIEFQSSwgQUkgQXV0b21hdGlvbiwgTW9kZWwgRGV2ZWxvcG1lbnQsIE1vZGVsIE9wdGltaXphdGlvbikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA2MTkuODg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNjE5Ljg4OTggY20KcQpCVCAxIDAgMCAxIDAgMS43IFRtIDEwLjMgVEwgL0YyIDguNiBUZiAwIDAgMCByZyAoUHJvZ3JhbW1pbmc6KSBUaiAvRjEgOC42IFRmICggUHl0aG9uKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDYwOS41ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiA2MDkuNTg5OCBjbQpxCkJUIDEgMCAwIDEgMCAxLjcgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChNTCAmIERlZXAgTGVhcm5pbmcgRnJhbWV3b3JrczopIFRqIC9GMSA4LjYgVGYgKCBUZW5zb3JGbG93LCBQeVRvcmNoLCBTY2lraXQtbGVhcm4sIEh1Z2dpbmcgRmFjZSkgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA1OTkuMjg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNTk5LjI4OTggY20KcQpCVCAxIDAgMCAxIDAgMS43IFRtIDEwLjMgVEwgL0YyIDguNiBUZiAwIDAgMCByZyAoV2ViLCBBUElzICYgRGVwbG95bWVudDopIFRqIC9GMSA4LjYgVGYgKCBGYXN0QVBJLCBTdHJlYW1saXQsIEdpdEh1YikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA1ODguOTg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNTg4Ljk4OTggY20KcQpCVCAxIDAgMCAxIDAgMS43IFRtIDEwLjMgVEwgL0YyIDguNiBUZiAwIDAgMCByZyAoUHl0aG9uIExpYnJhcmllczopIFRqIC9GMSA4LjYgVGYgKCBQYW5kYXMsIE51bVB5LCBNYXRwbG90bGliLCBTZWFib3JuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDU2OC4zODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNTY4LjM4OTggY20KcQpCVCAxIDAgMCAxIDAgMTIgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChEYXRhIEFuYWx5dGljczopIFRqIC9GMSA4LjYgVGYgKCBEYXRhIEFuYWx5c2lzLCBEYXRhIENsZWFuaW5nLCBEYXRhIFdyYW5nbGluZywgRGF0YSBQcmVwcm9jZXNzaW5nLCBEYXRhIFRyYW5zZm9ybWF0aW9uLCBEYXRhIFZhbGlkYXRpb24sKSBUaiBUKiAoRXhwbG9yYXRvcnkgRGF0YSBBbmFseXNpcyBcKEVEQVwpLCBTdGF0aXN0aWNhbCBBbmFseXNpcywgRmVhdHVyZSBFbmdpbmVlcmluZywgTW9kZWwgRXZhbHVhdGlvbiwgUmVwb3J0aW5nKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDU0Ny43ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNTQ3Ljc4OTggY20KcQpCVCAxIDAgMCAxIDAgMTIgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChEYXRhIFZpc3VhbGl6YXRpb24gJiBCSTopIFRqIC9GMSA4LjYgVGYgKCBQb3dlciBCSSwgUG93ZXIgUXVlcnksIEJ1c2luZXNzIEludGVsbGlnZW5jZSwgTWljcm9zb2Z0IEV4Y2VsLCBEYXNoYm9hcmQgRGV2ZWxvcG1lbnQsIEludGVyYWN0aXZlKSBUaiBUKiAoRGFzaGJvYXJkcywgRGF0YSBWaXN1YWxpemF0aW9uKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDUzNy40ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiA1MzcuNDg5OCBjbQpxCkJUIDEgMCAwIDEgMCAxLjcgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChUb29sczopIFRqIC9GMSA4LjYgVGYgKCBKdXB5dGVyIE5vdGVib29rLCBHb29nbGUgQ29sYWIsIFZTIENvZGUsIEdpdCwgR2l0SHViIFwoVmVyc2lvbiBDb250cm9sXCksIEZpZ21hKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDUyNy4xODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiA1MjcuMTg5OCBjbQpxCkJUIDEgMCAwIDEgMCAxLjcgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChMYW5ndWFnZXM6KSBUaiAvRjEgOC42IFRmICggRW5nbGlzaCwgVGFtaWwsIEhpbmRpLCBVcmR1KSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDUwNi41ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNTA2LjU4OTggY20KcQpCVCAxIDAgMCAxIDAgMTIgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChTb2Z0IFNraWxsczopIFRqIC9GMSA4LjYgVGYgKCBQcm9ibGVtIFNvbHZpbmcsIEFuYWx5dGljYWwgVGhpbmtpbmcsIFRlYW0gQ29sbGFib3JhdGlvbiwgQ29tbXVuaWNhdGlvbiwgVGVjaG5pY2FsIERvY3VtZW50YXRpb24sIFByZXNlbnRhdGlvbiwpIFRqIFQqIChQcm9qZWN0IERldmVsb3BtZW50KSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDQ4OS41ODk4IGNtCnEKLjEyMTU2OSAuNDM1Mjk0IC42OTgwMzkgcmcKQlQgMSAwIDAgMSAwIDIuNSBUbSAvRjIgMTAuNSBUZiAxMyBUTCAoV09SSyBFWFBFUklFTkNFKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDQ4Ny41ODk4IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuIDAgMCBtIDUxNS4yNzU2IDAgbCBTClEKUQpxCjEgMCAwIDEgNDAgNDczLjU4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMiBUbSAvRjIgOSBUZiAxMSBUTCAoQUkgRW5naW5lZXIgSW50ZXJuIHwgTUlOQUggVEVDSCB8IFNlcCAyMDI2IFwyMjYgTm92IDIwMjYpIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgNDYzLjI4OTggY20KQlQgL0YxIDggVGYgOS42IFRMIEVUCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAyLjMgVG0gKFwxNzcpIFRqIFQqIEVUClEKcQoxIDAgMCAxIDUyIDQ2My4yODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEuNyBUbSAvRjEgOC42IFRmIDEwLjMgVEwgKERldmVsb3BlZCBhbmQgaW1wbGVtZW50ZWQgQUktcG93ZXJlZCBzb2x1dGlvbnMgdXNpbmcgUHl0aG9uIGFuZCBNYWNoaW5lIExlYXJuaW5nIHRlY2huaXF1ZXMuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDQ0Mi42ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNDQyLjY4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIgVG0gL0YxIDguNiBUZiAxMC4zIFRMIC0wLjAwMzc3NCBUdyAoQnVpbHQgYW5kIGludGVncmF0ZWQgQUkgZnVuY3Rpb25hbGl0aWVzIGludG8gcmVhbC13b3JsZCBzb2Z0d2FyZSBhcHBsaWNhdGlvbnM7IHdvcmtlZCBvbiBBSS1iYXNlZCBhdXRvbWF0aW9uIGFuZCBpbnRlbGxpZ2VudCBhcHBsaWNhdGlvbikgVGogVCogMCBUdyAoZGV2ZWxvcG1lbnQuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDQzMi4zODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiA0MzIuMzg5OCBjbQpxCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxLjcgVG0gL0YxIDguNiBUZiAxMC4zIFRMIChDb2xsYWJvcmF0ZWQgd2l0aCB0aGUgZGV2ZWxvcG1lbnQgdGVhbSB0byBpbXByb3ZlIGFwcGxpY2F0aW9uIHBlcmZvcm1hbmNlOyBjb250cmlidXRlZCB0byB0ZXN0aW5nIGFuZCBkZXBsb3ltZW50LikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA0MTkuMzg5OCBjbQpxCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAyIFRtIC9GMiA5IFRmIDExIFRMIChBSSBFbmdpbmVlciBJbnRlcm4gfCBPUlZJT05BUiwgQmVuZ2FsdXJ1IHwgSnVuIDIwMjYgXDIyNiBBdWcgMjAyNikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCA0MDkuMDg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgNDA5LjA4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMS43IFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoRGV2ZWxvcGVkIGFuZCBpbXBsZW1lbnRlZCAzKyBBSSBhbmQgTWFjaGluZSBMZWFybmluZyBzb2x1dGlvbnMgdXNpbmcgUHl0aG9uLikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAzOTguNzg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMzk4Ljc4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMS43IFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoUGVyZm9ybWVkIGRhdGEgcHJlcHJvY2Vzc2luZywgZmVhdHVyZSBlbmdpbmVlcmluZyBhbmQgbW9kZWwgZXZhbHVhdGlvbjsgYW5hbHl6ZWQgZGF0YXNldHMgdXNpbmcgUGFuZGFzLCBOdW1QeSBhbmQgRXhjZWwuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDM3OC4xODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMzc4LjE4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIgVG0gL0YxIDguNiBUZiAxMC4zIFRMIChDb2xsYWJvcmF0ZWQgd2l0aCBhIDQtbWVtYmVyIHRlYW0gdG8gb3B0aW1pemUgbW9kZWwgcGVyZm9ybWFuY2U7IGRvY3VtZW50ZWQgcHJvamVjdHMgYW5kIHByZXNlbnRlZCB0ZWNobmljYWwgc29sdXRpb25zIGluKSBUaiBUKiAobWVudG9yIHJldmlld3MuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDM2NS4xODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIgVG0gL0YyIDkgVGYgMTEgVEwgKERhdGEgQW5hbHlzdCBJbnRlcm4gfCBPUlZJT05BUiwgQmVuZ2FsdXJ1IHwgSmFuIDIwMjYgXDIyNiBBcHIgMjAyNikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAzNTQuODg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMzU0Ljg4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMS43IFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoQ29sbGVjdGVkLCBjbGVhbmVkIGFuZCBhbmFseXplZCBkYXRhIGZyb20gMTArIGRhdGFzZXRzIHVzaW5nIFB5dGhvbiBhbmQgRXhjZWwsIGltcHJvdmluZyBkYXRhIHF1YWxpdHkuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDM0NC41ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiAzNDQuNTg5OCBjbQpxCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxLjcgVG0gL0YxIDguNiBUZiAxMC4zIFRMIChDcmVhdGVkIDUrIGludGVyYWN0aXZlIGRhc2hib2FyZHMgYW5kIHJlcG9ydHMgdXNpbmcgUG93ZXIgQkkgYW5kIGRldmVsb3BlZCA4KyBkYXRhIHZpc3VhbGl6YXRpb25zIHRvIGlkZW50aWZ5IGJ1c2luZXNzIHRyZW5kcy4pIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgMzMxLjU4OTggY20KcQpCVCAxIDAgMCAxIDAgMiBUbSAxMSBUTCAvRjIgOSBUZiAwIDAgMCByZyAoQUkgJiBNTCBJbnRlcm4gfCBNZXJpZGEgVGVjaCBNaW5kcywgQmVuZ2FsdXJ1IHwgSnVuIDIwMjUgXDIyNiBKdWwgMjAyNSkgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAzMTAuOTg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEyLjYgVG0gKFwxNzcpIFRqIFQqIEVUClEKcQoxIDAgMCAxIDUyIDMxMC45ODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEyIFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoQXNzaXN0ZWQgaW4gZGV2ZWxvcGluZyBNYWNoaW5lIExlYXJuaW5nIG1vZGVscyB1c2luZyBQeXRob247IHBlcmZvcm1lZCBkYXRhIHByZXByb2Nlc3NpbmcsIHZpc3VhbGl6YXRpb24gYW5kIGV4cGxvcmF0b3J5IGRhdGEpIFRqIFQqIChhbmFseXNpcyBvbiByZWFsLXdvcmxkIGRhdGFzZXRzLikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAzMDAuNjg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMzAwLjY4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMS43IFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoQ29sbGFib3JhdGVkIHdpdGggdGVhbSBtZW1iZXJzIHRvIHRlc3QgYW5kIG9wdGltaXplIG1hY2hpbmUgbGVhcm5pbmcgbW9kZWxzLikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAyODMuNjg5OCBjbQpxCi4xMjE1NjkgLjQzNTI5NCAuNjk4MDM5IHJnCkJUIDEgMCAwIDEgMCAyLjUgVG0gL0YyIDEwLjUgVGYgMTMgVEwgKFBST0pFQ1RTKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDI4MS42ODk4IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuIDAgMCBtIDUxNS4yNzU2IDAgbCBTClEKUQpxCjEgMCAwIDEgNDAgMjY3LjY4OTggY20KcQpCVCAxIDAgMCAxIDAgMiBUbSAxMSBUTCAvRjIgOSBUZiAwIDAgMCByZyAoQUktQmFzZWQgQ291cnNlIFJlY29tbWVuZGF0aW9uICYgUHJlZGljdGlvbiBTeXN0ZW0pIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgMjQ3LjA4OTggY20KQlQgL0YxIDggVGYgOS42IFRMIEVUCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxMi42IFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiAyNDcuMDg5OCBjbQpxCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxMiBUbSAvRjEgOC42IFRmIDEwLjMgVEwgKERldmVsb3BlZCBhbiBBSS1wb3dlcmVkIHdlYiBhcHBsaWNhdGlvbiB0byByZWNvbW1lbmQgc3VpdGFibGUgY291cnNlcyBiYXNlZCBvbiBzdHVkZW50cycgYWNhZGVtaWMgcGVyZm9ybWFuY2UgYW5kIHBlcnNvbmFsKSBUaiBUKiAoZGV0YWlscy4pIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgMjI2LjQ4OTggY20KQlQgL0YxIDggVGYgOS42IFRMIEVUCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxMi42IFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiAyMjYuNDg5OCBjbQpxCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxMiBUbSAvRjEgOC42IFRmIDEwLjMgVEwgKERlc2lnbmVkIGFuIGludGVsbGlnZW50IHJlY29tbWVuZGF0aW9uIHdvcmtmbG93IHVzaW5nIGhpc3RvcmljYWwgYWNhZGVtaWMgZGF0YXNldHM7IGltcGxlbWVudGVkIGEgdHJhaW5lZCBNYWNoaW5lIExlYXJuaW5nKSBUaiBUKiAobW9kZWwgXChTY2lraXQtbGVhcm5cKSB0byBwcmVkaWN0IGNvdXJzZSBlbGlnaWJpbGl0eSBmcm9tIHN0dWRlbnQgbWFya3MuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDIwNS44ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMjA1Ljg4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIgVG0gL0YxIDguNiBUZiAxMC4zIFRMIChJbnRlZ3JhdGVkIGJhY2tlbmQgcHJlZGljdGlvbiBsb2dpYyB0byBhbmFseXplIHN0dWRlbnQgZGF0YSBhbmQgZ2VuZXJhdGUgcGVyc29uYWxpemVkIGNvdXJzZSByZWNvbW1lbmRhdGlvbnM7IHVzZWQgQUktYXNzaXN0ZWQpIFRqIFQqIChkZXZlbG9wbWVudCB0b29scyB0byBidWlsZCB0aGUgYXBwbGljYXRpb24ncyBpbnRlcmZhY2UgYW5kIGZ1bmN0aW9uYWxpdHkuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDE5NS41ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiAxOTUuNTg5OCBjbQpxCkJUIDEgMCAwIDEgMCAxLjcgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChUZWNobm9sb2dpZXM6KSBUaiAvRjEgOC42IFRmICggUHl0aG9uLCBNYWNoaW5lIExlYXJuaW5nLCBQYW5kYXMsIE51bVB5LCBTY2lraXQtbGVhcm4sIEFJLUFzc2lzdGVkIERldmVsb3BtZW50IFRvb2xzKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDE4Mi41ODk4IGNtCnEKQlQgMSAwIDAgMSAwIDIgVG0gMTEgVEwgL0YyIDkgVGYgMCAwIDAgcmcgKENvbXBhbnkgRGF0YSBBbmFseXNpcyAmIEJ1c2luZXNzIEludGVsbGlnZW5jZSBEYXNoYm9hcmQpIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgMTcyLjI4OTggY20KQlQgL0YxIDggVGYgOS42IFRMIEVUCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAyLjMgVG0gKFwxNzcpIFRqIFQqIEVUClEKcQoxIDAgMCAxIDUyIDE3Mi4yODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEuNyBUbSAvRjEgOC42IFRmIDEwLjMgVEwgKENvbGxlY3RlZCBhbmQgYW5hbHl6ZWQgaGlzdG9yaWNhbCBjb21wYW55IGRhdGFzZXRzIHRvIGlkZW50aWZ5IGJ1c2luZXNzIHRyZW5kcywgcGF0dGVybnMgYW5kIHBlcmZvcm1hbmNlIGluc2lnaHRzLikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAxNjEuOTg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMTYxLjk4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMS43IFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoUGVyZm9ybWVkIGVuZC10by1lbmQgZGF0YSBjbGVhbmluZywgcHJlcHJvY2Vzc2luZywgdHJhbnNmb3JtYXRpb24gYW5kIHZhbGlkYXRpb24gdG8gZW5zdXJlIGRhdGEgYWNjdXJhY3kgYW5kIGNvbnNpc3RlbmN5LikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAxNTEuNjg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDIuMyBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMTUxLjY4OTggY20KcQowIDAgMCByZwpCVCAxIDAgMCAxIDAgMS43IFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoVXNlZCBQb3dlciBRdWVyeSBmb3IgZGF0YSBleHRyYWN0aW9uLCBjbGVhbmluZyBhbmQgdHJhbnNmb3JtYXRpb24gdG8gZ2VuZXJhdGUgbWVhbmluZ2Z1bCBidXNpbmVzcyBLUElzLikgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAxMzEuMDg5OCBjbQpCVCAvRjEgOCBUZiA5LjYgVEwgRVQKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEyLjYgVG0gKFwxNzcpIFRqIFQqIEVUClEKcQoxIDAgMCAxIDUyIDEzMS4wODk4IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEyIFRtIC9GMSA4LjYgVGYgMTAuMyBUTCAoRGV2ZWxvcGVkIGludGVyYWN0aXZlIFBvd2VyIEJJIGRhc2hib2FyZHMgd2l0aCBkeW5hbWljIHZpc3VhbGl6YXRpb25zLCBjaGFydHMsIGZpbHRlcnMgYW5kIHNsaWNlcnM7IHVzZWQgTWljcm9zb2Z0IEV4Y2VsIGZvciBhbmFseXNpcywpIFRqIFQqIChyZXBvcnRpbmcgYW5kIHZhbGlkYXRpb24uKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDEyMC43ODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMi4zIFRtIChcMTc3KSBUaiBUKiBFVApRCnEKMSAwIDAgMSA1MiAxMjAuNzg5OCBjbQpxCjAgMCAwIHJnCkJUIDEgMCAwIDEgMCAxLjcgVG0gL0YxIDguNiBUZiAxMC4zIFRMIChUcmFuc2Zvcm1lZCByYXcgYnVzaW5lc3MgZGF0YSBpbnRvIGFjdGlvbmFibGUgaW5zaWdodHMgdG8gc3VwcG9ydCBkYXRhLWRyaXZlbiBkZWNpc2lvbi1tYWtpbmcuKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDEwMC4xODk4IGNtCkJUIC9GMSA4IFRmIDkuNiBUTCBFVAowIDAgMCByZwpCVCAxIDAgMCAxIDAgMTIuNiBUbSAoXDE3NykgVGogVCogRVQKUQpxCjEgMCAwIDEgNTIgMTAwLjE4OTggY20KcQpCVCAxIDAgMCAxIDAgMTIgVG0gMTAuMyBUTCAvRjIgOC42IFRmIDAgMCAwIHJnIChUb29scyAmIFRlY2hub2xvZ2llczopIFRqIC9GMSA4LjYgVGYgKCBQb3dlciBCSSwgUG93ZXIgUXVlcnksIE1pY3Jvc29mdCBFeGNlbCwgRGF0YSBDbGVhbmluZywgRGF0YSBUcmFuc2Zvcm1hdGlvbiwgRGF0YSBWaXN1YWxpemF0aW9uLCBCdXNpbmVzcykgVGogVCogKEludGVsbGlnZW5jZSkgVGogVCogRVQKUQpRClEKcQoxIDAgMCAxIDQwIDgzLjE4OTc2IGNtCnEKLjEyMTU2OSAuNDM1Mjk0IC42OTgwMzkgcmcKQlQgMSAwIDAgMSAwIDIuNSBUbSAvRjIgMTAuNSBUZiAxMyBUTCAoRURVQ0FUSU9OKSBUaiBUKiBFVApRClEKcQoxIDAgMCAxIDQwIDgxLjE4OTc2IGNtCnEKMSB3CjEgSgowIDAgMCBSRwpuIDAgMCBtIDUxNS4yNzU2IDAgbCBTClEKUQpxCjEgMCAwIDEgNDAgNjcuODg5NzYgY20KcQowIDAgMCBSRwpuIDIwMi45NzcyIC42MjUgbSAyNzQuMTg1MiAuNjI1IGwgUwpCVCAxIDAgMCAxIDAgMS43IFRtIDEwLjMgVEwgL0YyIDguNiBUZiAwIDAgMCByZyAoQi5UZWNoIFwyMjYgQXJ0aWZpY2lhbCBJbnRlbGxpZ2VuY2UgYW5kIERhdGEgU2NpZW5jZSkgVGogL0YxIDguNiBUZiAoIHwgKSBUaiAoQ3VycmVudGx5IFB1cnN1aW5nKSBUaiAoIHwgMjAyMyBcMjI2IEV4cGVjdGVkIDIwMjcpIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgNTcuNTg5NzYgY20KcQpCVCAxIDAgMCAxIDAgMS43IFRtIDEwLjMgVEwgL0YxIDguNiBUZiAwIDAgMCByZyAoQy4gQWJkdWwgSGFrZWVtIENvbGxlZ2Ugb2YgRW5naW5lZXJpbmcgJiBUZWNobm9sb2d5LCBBbm5hIFVuaXZlcnNpdHkpIFRqIFQqIEVUClEKUQpxCjEgMCAwIDEgNDAgNDAuNTg5NzYgY20KcQouMTIxNTY5IC40MzUyOTQgLjY5ODAzOSByZwpCVCAxIDAgMCAxIDAgMi41IFRtIC9GMiAxMC41IFRmIDEzIFRMIChDRVJUSUZJQ0FUSU9OUykgVGogVCogRVQKUQpRCnEKMSAwIDAgMSA0MCAzOC41ODk3NiBjbQpxCjEgdwoxIEoKMCAwIDAgUkcKbiAwIDAgbSA1MTUuMjc1NiAwIGwgUwpRClEKcQoxIDAgMCAxIDQwIDI1LjI4OTc2IGNtCnEKMCAwIDAgcmcKQlQgMSAwIDAgMSAwIDEuNyBUbSAvRjEgOC42IFRmIDEwLjMgVEwgKENvdXJzZSBDb21wbGV0aW9uIENlcnRpZmljYXRlczogUHl0aG9uIHwgRGF0YSBBbmFseXNpcyB8IFBvd2VyIEJJIHwgVVgpIFRqIFQqIEVUClEKUQogCgpRCgplbmRzdHJlYW0KZW5kb2JqCjE1IDAgb2JqCjw8Ci9MZW5ndGggMTg0Mgo+PgpzdHJlYW0KcQowLjAgMC4wIDU5NS4yNzU2IDkyOC41ODk4IHJlClcKbgoxIDAgMCAxIDAgMCBjbQpCVAovRjEtMCAxMiBUZgoxNC40IFRMCkVUCkJUCi9GMi0wIDkgVGYKMTAuOCBUTApFVApCVAoxIDAgMCAxIDQwIDE3NS42ODk4IFRtCihVSVwwNTdVWCBEZXNpZ24gXDIyNiBXZWIgXDA0NiBNb2JpbGUgQXBwbGljYXRpb24gSW50ZXJmYWNlcykgVGoKVCoKRVQKQlQKL0YxLTAgOCBUZgo5LjYgVEwKRVQKQlQKMSAwIDAgMSA0MCAxNjUuMjg5OCBUbQo8N2Y+IFRqClQqCkVUCkJUCi9GMS0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDUyIDE2NS4yODk4IFRtCihEZXNpZ25lZCBtb2Rlcm4gYW5kIHVzZXJcMDU1ZnJpZW5kbHkgd2ViIGFuZCBtb2JpbGUgYXBwbGljYXRpb24gaW50ZXJmYWNlcyB1c2luZyBGaWdtYVwwNTYpIFRqClQqCkVUCkJUCi9GMS0wIDggVGYKOS42IFRMCkVUCkJUCjEgMCAwIDEgNDAgMTU0Ljk4OTggVG0KPDdmPiBUagpUKgpFVApCVAovRjEtMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA1MiAxNTQuOTg5OCBUbQooQ3JlYXRlZCBVSVwwNTdVWCBkZXNpZ24gY29uY2VwdHMgaW5zcGlyZWQgYnkgcG9wdWxhciBwbGF0Zm9ybXMgc3VjaCBhcyBMaW5rZWRJblwwNTQgV2hhdHNBcHBcMDU0IGFuZCBOZXRmbGl4XDA1NikgVGoKVCoKRVQKQlQKL0YxLTAgOCBUZgo5LjYgVEwKRVQKQlQKMSAwIDAgMSA0MCAxNDQuNjg5OCBUbQo8N2Y+IFRqClQqCkVUCkJUCi9GMS0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDUyIDE0NC42ODk4IFRtCihEZXZlbG9wZWQgd2lyZWZyYW1lc1wwNTQgaGlnaFwwNTVmaWRlbGl0eSBVSSBzY3JlZW5zXDA1NCBhbmQgaW50ZXJhY3RpdmUgcHJvdG90eXBlc1wwNTYpIFRqClQqCkVUCkJUCi9GMS0wIDggVGYKOS42IFRMCkVUCkJUCjEgMCAwIDEgNDAgMTM0LjM4OTggVG0KPDdmPiBUagpUKgpFVApCVAovRjEtMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA1MiAxMzQuMzg5OCBUbQooRm9jdXNlZCBvbiB1c2VyIGV4cGVyaWVuY2VcMDU0IHZpc3VhbCBjb25zaXN0ZW5jeVwwNTQgbmF2aWdhdGlvbiBmbG93XDA1NCBhbmQgcmVzcG9uc2l2ZSBkZXNpZ24gY29uY2VwdHNcMDU2KSBUagpUKgpFVApCVAovRjEtMCA4IFRmCjkuNiBUTApFVApCVAoxIDAgMCAxIDQwIDEyNC4wODk4IFRtCjw3Zj4gVGoKVCoKRVQKQlQKL0YxLTAgOC42IFRmCjEwLjMyIFRMCkVUCkJUCjEgMCAwIDEgNTIgMTI0LjA4OTggVG0KKEFwcGxpZWQgVUlcMDU3VVggcHJpbmNpcGxlcyB0byBjcmVhdGUgaW50dWl0aXZlIGFuZCB2aXN1YWxseSBhcHBlYWxpbmcgZGlnaXRhbCBleHBlcmllbmNlc1wwNTYpIFRqClQqCkVUCkJUCi9GMS0wIDggVGYKOS42IFRMCkVUCkJUCjEgMCAwIDEgNDAgMTEzLjc4OTggVG0KPDdmPiBUagpUKgpFVApCVAovRjItMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA1MiAxMTMuNzg5OCBUbQooVG9vbFwwNzIpIFRqClQqCkVUCkJUCi9GMS0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDczLjAxODQgMTEzLjc4OTggVG0KKCBGaWdtYSkgVGoKVCoKRVQKQlQKL0YxLTAgOCBUZgo5LjYgVEwKRVQKQlQKMSAwIDAgMSA0MCAxMDMuNDg5OCBUbQo8N2Y+IFRqClQqCkVUCkJUCi9GMi0wIDguNiBUZgoxMC4zMiBUTApFVApCVAoxIDAgMCAxIDUyIDEwMy40ODk4IFRtCihEb21haW5cMDcyKSBUagpUKgpFVApCVAovRjEtMCA4LjYgVGYKMTAuMzIgVEwKRVQKQlQKMSAwIDAgMSA4Ni40IDEwMy40ODk4IFRtCiggVUlcMDU3VVggRGVzaWduXDA1NCBXaXJlZnJhbWluZ1wwNTQgUHJvdG90eXBpbmdcMDU0IFVzZXIgSW50ZXJmYWNlIERlc2lnblwwNTYpIFRqClQqCkVUClEKCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDE2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAxNSAwMDAwMCBuIAowMDAwMDAwMDgzIDAwMDAwIG4gCjAwMDAwMDAxNDIgMDAwMDAgbiAKMDAwMDAwMDQwNiAwMDAwMCBuIAowMDAwMDAwNjM4IDAwMDAwIG4gCjAwMDAwMDA4MzMgMDAwMDAgbiAKMDAwMDAwMTA2NSAwMDAwMCBuIAowMDAwMDE3MjEwIDAwMDAwIG4gCjAwMDAwMTcyNzggMDAwMDAgbiAKMDAwMDAxNzM4NSAwMDAwMCBuIAowMDAwMDE3NDk4IDAwMDAwIG4gCjAwMDAwMTc4MjMgMDAwMDAgbiAKMDAwMDAxNzkzMSAwMDAwMCBuIAowMDAwMDE4MDQ0IDAwMDAwIG4gCjAwMDAwMzE2NzUgMDAwMDAgbiAKdHJhaWxlcgo8PAovU2l6ZSAxNgovUm9vdCAxIDAgUgovSW5mbyAxMSAwIFIKL0lEIFsgPDU1OTA3YWM3MTFkYTdjNDY4MWJhYmFjZmFlOGU2ZjdlPiA8NTU5MDdhYzcxMWRhN2M0NjgxYmFiYWNmYWU4ZTZmN2U+IF0KPj4Kc3RhcnR4cmVmCjMzNTcwCiUlRU9GCg==',
+  size: 34048,
+  date: '',
+  bundled: true
+};
+
+const ResumeStore = {
+  KEY: 'abrar_resume_v1',
+  get() { return LS.get(this.KEY, null) || DEFAULT_RESUME; },
+  set(v) {
+    const ok = LS.set(this.KEY, v);
+    if (!ok) toast('Resume too large for browser storage — keep it under ~3 MB.', true);
+    return ok;
+  },
+  clear() { LS.del(this.KEY); }
+};
+
+/* Blob-URL helper: turns the stored PDF into a browser-native
+   object URL so the inline preview, download and open-in-tab all
+   work reliably on desktop and mobile. */
+let _resumeUrlCache = { src: null, url: null };
+function getResumeUrl() {
+  const r = ResumeStore.get();
+  if (!r) return '';
+  if (_resumeUrlCache.src !== r.dataUrl) {
+    if (_resumeUrlCache.url && _resumeUrlCache.url.indexOf('blob:') === 0) {
+      try { URL.revokeObjectURL(_resumeUrlCache.url); } catch (e) {}
+    }
+    let url = r.dataUrl;
+    try {
+      const b64 = r.dataUrl.split(',')[1];
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+    } catch (e) { /* fall back to the raw data URL */ }
+    _resumeUrlCache = { src: r.dataUrl, url: url };
+  }
+  return _resumeUrlCache.url;
+}
+
+function renderResume() {
+  const r = ResumeStore.get();
+  const empty = $('#resume-empty');
+  const wrap = $('#resume-frame-wrap');
+  $('#resume-filename').textContent = r ? r.name : 'No resume uploaded yet';
+  if (r) {
+    empty.style.display = 'none';
+    wrap.style.display = 'flex';
+    if (!wrap.querySelector('iframe')) wrap.innerHTML = '<iframe title="Resume preview" id="resume-frame"></iframe>';
+    $('#resume-frame').src = getResumeUrl();
+    const openBtn = $('#resume-open-btn');
+    if (openBtn) openBtn.href = getResumeUrl();
+    $('#resume-meta').textContent = r.bundled ? 'Included with the portfolio · upload anytime to replace it with a newer version' : ('Updated ' + r.date + ' · ' + (r.size / 1024).toFixed(0) + ' KB · stored in this browser');
+  } else {
+    empty.style.display = 'grid';
+    wrap.style.display = 'none';
+    wrap.innerHTML = '';
+    $('#resume-meta').textContent = 'PDF only · stays on this device';
+  }
+}
+
+function initResume() {
+  const input = $('#resume-file-input');
+  $('#resume-upload-btn').addEventListener('click', () => input.click());
+  $('#hero-resume-btn').addEventListener('click', (e) => {
+    const r = ResumeStore.get();
+    if (r) {
+      e.preventDefault();
+      const a = document.createElement('a');
+      a.href = getResumeUrl() || r.dataUrl; a.download = r.name || 'abrar-a-resume.pdf';
+      document.body.appendChild(a); a.click(); a.remove();
+    } else {
+      toast('Upload your resume PDF below first.');
+    }
+  });
+  $('#resume-download-btn').addEventListener('click', () => {
+    const r = ResumeStore.get();
+    if (!r) { input.click(); return; }
+    const a = document.createElement('a');
+    a.href = getResumeUrl() || r.dataUrl; a.download = r.name || 'abrar-a-resume.pdf';
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  input.addEventListener('change', () => {
+    const f = input.files[0];
+    if (!f) return;
+    if (f.type !== 'application/pdf') { toast('Please upload a PDF file.', true); input.value = ''; return; }
+    if (f.size > 3.2 * 1024 * 1024) { toast('PDF is larger than ~3 MB — browser storage may reject it.', true); }
+    const reader = new FileReader();
+    reader.onload = () => {
+      const ok = ResumeStore.set({ name: f.name, dataUrl: reader.result, size: f.size, date: new Date().toLocaleDateString('en-IN') });
+      if (ok) { renderResume(); toast('Resume uploaded.'); }
+    };
+    reader.readAsDataURL(f);
+    input.value = '';
+  });
+}
+
+/* ============================================================
+   PROFILE AVATAR + COLLEGE LOGO (click to upload)
+   ============================================================ */
+function initMediaUploads() {
+  const avatar = $('#profile-avatar');
+  const monogram = $('#avatar-monogram');
+  const savedAvatar = LS.get('abrar_avatar_v1', null);
+  if (savedAvatar) {
+    monogram.outerHTML = '<img src="' + savedAvatar + '" alt="Abrar A">';
+    const h = document.querySelector('.pc-hint');
+    if (h) h.style.display = 'none';
+  }
+  const fileInput = document.createElement('input');
+  fileInput.type = 'file'; fileInput.accept = 'image/*'; fileInput.hidden = true;
+  document.body.appendChild(fileInput);
+  avatar.addEventListener('click', () => fileInput.click());
+  fileInput.addEventListener('change', async () => {
+    const f = fileInput.files[0];
+    if (!f) return;
+    try {
+      const dataUrl = await compressImage(f, 400, 0.85);
+      LS.set('abrar_avatar_v1', dataUrl);
+      const existing = avatar.querySelector('img');
+      if (existing) existing.src = dataUrl;
+      else avatar.insertAdjacentHTML('beforeend', '<img src="' + dataUrl + '" alt="Abrar A">');
+      const h = document.querySelector('.pc-hint');
+      if (h) h.style.display = 'none';
+      toast('Profile photo updated.');
+    } catch (e) { toast('Could not read that image.', true); }
+    fileInput.value = '';
+  });
+
+  // College logo
+  const logoBox = $('#edu-logo');
+  const logoInput = $('#edu-logo-input');
+  const savedLogo = LS.get('abrar_edulogo_v1', null);
+  if (savedLogo) logoBox.insertAdjacentHTML('beforeend', '<img src="' + savedLogo + '" alt="College logo">');
+  logoBox.addEventListener('click', () => logoInput.click());
+  logoInput.addEventListener('change', async () => {
+    const f = logoInput.files[0];
+    if (!f) return;
+    try {
+      const dataUrl = await compressImage(f, 300, 0.85);
+      LS.set('abrar_edulogo_v1', dataUrl);
+      const existing = logoBox.querySelector('img');
+      if (existing) existing.src = dataUrl;
+      else logoBox.insertAdjacentHTML('beforeend', '<img src="' + dataUrl + '" alt="College logo">');
+      toast('College logo updated.');
+    } catch (e) { toast('Could not read that image.', true); }
+    logoInput.value = '';
+  });
+}
+
+/* ============================================================
+   CONTACT — compose a mailto draft
+   ============================================================ */
+function initContact() {
+  // FormSubmit delivers form messages directly to Abrar's inbox.
+  // No account/API key needed — the first ever submission sends a
+  // one-time activation email that Abrar must confirm.
+  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/abrarrx65@gmail.com';
+  const form = $('#contact-form');
+  const submitBtn = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = $('#cf-name').value.trim();
+    const email = $('#cf-email').value.trim();
+    const subject = $('#cf-subject').value.trim();
+    const message = $('#cf-message').value.trim();
+    if (!name || !email || !subject || !message) {
+      toast('Please fill in all fields.', true);
+      return;
+    }
+    const origLabel = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = '.65';
+    submitBtn.textContent = 'Sending…';
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          name: name,
+          email: email,
+          _replyto: email,
+          _subject: 'Portfolio contact: ' + subject,
+          message: message
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === 'false' || data.success === false) {
+        throw new Error(data.message || ('HTTP ' + res.status));
+      }
+      toast('Message sent to Abrar — thank you! He will reply soon.');
+      form.reset();
+    } catch (err) {
+      // Offline or service unavailable: never lose the message —
+      // hand it to the visitor's own email app pre-filled.
+      const body = 'Hi Abrar,\n\n' + message + '\n\n— ' + name + '\n' + email;
+      location.href = 'mailto:abrarrx65@gmail.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      toast('Direct send unavailable — opening your email app with the message.', true);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '';
+      submitBtn.innerHTML = origLabel;
+    }
+  });
+}
+
+/* ============================================================
+   BOOTSTRAP
+   ============================================================ */
+function initApp() {
+  renderStats();
+  renderSkills();
+  renderTimeline();
+  renderHighlights();
+  renderProjects();
+  initNav();
+  initScrollFX();
+  initReveals();
+  initTilt();
+  initMagnetic();
+  initCursorLight();
+  initModals();
+  initProjectForm();
+  initResume();
+  renderResume();
+  initMediaUploads();
+  initContact();
+
+  // Global click delegation for dynamic buttons
+  document.addEventListener('click', (e) => {
+    const view = e.target.closest('[data-view]');
+    if (view) { openProject(view.dataset.view); return; }
+    const edit = e.target.closest('[data-edit]');
+    if (edit) { fillForm(ProjectStore.get(edit.dataset.edit)); $('#mgmt-list').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+    const del = e.target.closest('[data-del]');
+    if (del) {
+      const p = ProjectStore.get(del.dataset.del);
+      if (p && confirm('Delete "' + p.name + '"? This cannot be undone.')) {
+        ProjectStore.remove(p.id);
+        renderProjects();
+        renderMgmtList();
+        toast('Project deleted.');
+      }
+    }
+    const pill = e.target.closest('[data-filter]');
+    if (pill) { currentFilter = pill.dataset.filter; renderProjects(); }
+  });
+
+  $('#manage-projects-btn').addEventListener('click', openManage);
+}
+document.addEventListener('DOMContentLoaded', initApp);
+
+</script>
+</body>
+</html>

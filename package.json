@@ -1,0 +1,26 @@
+{
+  "name": "abrar-ai-engineer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abrar A — AI Engineer portfolio. Interactive 3D single-page site (Three.js, glassmorphism, scroll animations) with project management, resume preview and a working contact form.",
+  "keywords": [
+    "portfolio",
+    "ai-engineer",
+    "three.js",
+    "webgl",
+    "glassmorphism",
+    "vanilla-js"
+  ],
+  "author": "Abrar A",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

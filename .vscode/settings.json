@@ -1,0 +1,8 @@
+{
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.CustomBrowser": "chrome",
+  "editor.formatOnSave": false,
+  "files.associations": {
+    "*.html": "html"
+  }
+}
